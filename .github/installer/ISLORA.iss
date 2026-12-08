@@ -25,8 +25,8 @@ PrivilegesRequiredOverridesAllowed=dialog
 DefaultDirName={autopf}\{#MyAppName}
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
-ArchitecturesAllowed=x64compatible
-ArchitecturesInstallIn64BitMode=x64compatible
+ArchitecturesAllowed=x64compatible or arm64 or x86compatible
+ArchitecturesInstallIn64BitMode=x64compatible or arm64
 MinVersion=10.0.17763
 LicenseFile=EULA.txt
 SetupIconFile=islora.ico
@@ -58,7 +58,9 @@ english.DesktopIcon=Create a desktop shortcut
 Name: "desktopicon"; Description: "{cm:DesktopIcon}"; Flags: unchecked
 
 [Files]
-Source: "ISLORA.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "x64\ISLORA.exe"; DestDir: "{app}"; Flags: ignoreversion; Check: UseX64
+Source: "arm64\ISLORA.exe"; DestDir: "{app}"; Flags: ignoreversion; Check: UseArm64
+Source: "x86\ISLORA.exe"; DestDir: "{app}"; Flags: ignoreversion; Check: UseX86
 Source: "EULA.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "THIRD_PARTY_NOTICES.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "PRIVACY.md"; DestDir: "{app}"; Flags: ignoreversion
@@ -76,6 +78,22 @@ Filename: "{app}\{#MyAppExe}"; Description: "{cm:LaunchProgram,{#MyAppName}}"; F
 Filename: "{app}\{#MyAppExe}"; Parameters: "--quiet"; Flags: nowait; Check: WizardSilent
 
 [Code]
+// Which ISLORA.exe to install: the native one for ARM64, x64, or 32-bit x86.
+function UseArm64(): Boolean;
+begin
+  Result := IsArm64;
+end;
+
+function UseX64(): Boolean;
+begin
+  Result := IsX64Compatible and (not IsArm64);
+end;
+
+function UseX86(): Boolean;
+begin
+  Result := (not IsX64Compatible) and (not IsArm64);
+end;
+
 function LangCode(Param: String): String;
 begin
   if ActiveLanguage = 'ukrainian' then Result := 'uk'
