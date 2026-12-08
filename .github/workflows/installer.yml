@@ -21,6 +21,7 @@ permissions:
 jobs:
   build:
     runs-on: windows-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
 
@@ -50,7 +51,9 @@ jobs:
         shell: pwsh
         run: |
           $ver = (Get-Content .github/installer/VERSION).Trim()
-          $p = Start-Process "build/Output/ISLORA_Setup_$ver.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -PassThru -Wait
+          # WaitForExit, not -Wait: -Wait would also wait for ISLORA, which the installer starts
+          $p = Start-Process "build/Output/ISLORA_Setup_$ver.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -PassThru
+          if (!$p.WaitForExit(180000)) { throw "setup did not finish" }
           if ($p.ExitCode -ne 0) { throw "setup exit code $($p.ExitCode)" }
           $exe = "$env:LOCALAPPDATA\Programs\ISLORA\ISLORA.exe"
           if (!(Test-Path $exe)) { throw "ISLORA.exe was not installed" }
