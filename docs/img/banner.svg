@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8B5CFF"/><stop offset=".55" stop-color="#22D3EE"/><stop offset="1" stop-color="#3CF2B0"/></linearGradient>
+<radialGradient id="r1" cx=".15" cy="1.1" r=".8"><stop offset="0" stop-color="#8B5CFF" stop-opacity=".45"/><stop offset="1" stop-color="#8B5CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="r2" cx=".9" cy="1.15" r=".7"><stop offset="0" stop-color="#3CF2B0" stop-opacity=".35"/><stop offset="1" stop-color="#3CF2B0" stop-opacity="0"/></radialGradient>
+<filter id="b"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1280" height="640" fill="#07080E"/>
+<rect width="1280" height="640" fill="url(#r1)"/><rect width="1280" height="640" fill="url(#r2)"/>
+<svg x="96" y="180" width="280" height="280" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14112B"/>
+      <stop offset="1" stop-color="#05060D"/>
+    </linearGradient>
+    <linearGradient id="aur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CFF"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#3CF2B0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+    <filter id="blur2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2A33"/>
+      <stop offset="0.18" stop-color="#050507"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <clipPath id="sq"><rect x="40" y="40" width="944" height="944" rx="220"/></clipPath>
+  </defs>
+  <rect x="40" y="40" width="944" height="944" rx="220" fill="url(#bg)"/>
+  <g clip-path="url(#sq)">
+    <!-- aurora -->
+    <path d="M120 640 C 300 470, 420 720, 560 560 S 820 470, 920 600 L 920 760 C 760 690, 640 820, 500 740 S 260 700, 120 800 Z" fill="url(#aur)" opacity="0.85" filter="url(#blur)"/>
+    <path d="M170 650 C 320 540, 430 700, 560 600 S 790 520, 880 620" stroke="url(#aur)" stroke-width="34" fill="none" stroke-linecap="round" filter="url(#blur2)" opacity="0.9"/>
+    <path d="M170 650 C 320 540, 430 700, 560 600 S 790 520, 880 620" stroke="#fff" stroke-opacity="0.55" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- island glow -->
+  <rect x="232" y="300" width="560" height="176" rx="88" fill="url(#aur)" filter="url(#blur)" opacity="0.75"/>
+  <!-- island -->
+  <rect x="232" y="300" width="560" height="176" rx="88" fill="url(#pill)" stroke="url(#aur)" stroke-width="6"/>
+  <circle cx="696" cy="388" r="34" fill="#0B0D18"/>
+  <circle cx="696" cy="388" r="20" fill="url(#aur)"/>
+  <circle cx="689" cy="381" r="6" fill="#fff" opacity="0.8"/>
+  <rect x="300" y="370" width="230" height="36" rx="18" fill="url(#aur)" opacity="0.95"/>
+</svg>
+<text x="430" y="300" font-family="Inter Display" font-weight="800" font-size="118" letter-spacing="14" fill="url(#g)">ISLORA</text>
+<text x="436" y="360" font-family="Inter" font-weight="500" font-size="34" fill="#C9CEDB">Живой остров для Windows</text>
+<g transform="translate(436,402)">
+<rect x="0" y="0" width="470" height="56" rx="28" fill="url(#g)" opacity=".45" filter="url(#b)"/>
+<rect x="0" y="0" width="470" height="56" rx="28" fill="#000" stroke="#ffffff" stroke-opacity=".08"/>
+<rect x="11" y="10" width="36" height="36" rx="10" fill="url(#g)"/>
+<text x="62" y="35" font-family="Inter" font-weight="600" font-size="19" fill="#fff">Northern Lights · Aurora Waves</text>
+<g fill="#22D3EE"><rect x="408" y="20" width="5" height="16" rx="2.5"/><rect x="418" y="14" width="5" height="28" rx="2.5"/><rect x="428" y="22" width="5" height="12" rx="2.5"/><rect x="438" y="16" width="5" height="24" rx="2.5"/></g>
+</g>
+<text x="436" y="520" font-family="Inter" font-size="22" fill="#8A90A3">Музыка · Громкость · Таймеры · Загрузки · Уведомления · Наушники</text>
+</svg>

@@ -1,0 +1,111 @@
+name: Build installer
+
+# Из .github/installer/ISLORA_<версия>_binaries.zip собирает:
+#   downloads/ISLORA_Setup_<версия>.exe  — установщик
+#   downloads/ISLORA_<версия>_x64.zip    — переносная версия
+#   downloads/latest.json, SHA256SUMS.txt — по ним ISLORA узнаёт об обновлениях
+# и прикрепляет файлы к релизу v<версия>, если он уже создан.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/installer/**'
+      - '.github/workflows/installer.yml'
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Unpack the program
+        shell: pwsh
+        run: |
+          $ver = (Get-Content .github/installer/VERSION).Trim()
+          Expand-Archive ".github/installer/ISLORA_${ver}_binaries.zip" -DestinationPath unz
+          New-Item -ItemType Directory build | Out-Null
+          Copy-Item "unz/ISLORA_${ver}_binaries/*" build/
+          Copy-Item .github/installer/islora.ico build/islora.ico
+          $utf8bom = New-Object System.Text.UTF8Encoding $true
+          foreach ($f in 'EULA.txt','THIRD_PARTY_NOTICES.txt') {
+            $t = [IO.File]::ReadAllText("$PWD/build/$f", [Text.Encoding]::UTF8)
+            [IO.File]::WriteAllText("$PWD/build/$f", $t, $utf8bom)
+          }
+          $iss = [IO.File]::ReadAllText("$PWD/.github/installer/ISLORA.iss", [Text.Encoding]::UTF8).Replace('@VERSION@', $ver)
+          [IO.File]::WriteAllText("$PWD/build/ISLORA.iss", $iss, $utf8bom)
+
+      - name: Compile the installer
+        shell: pwsh
+        run: |
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /Q build\ISLORA.iss
+          if ($LASTEXITCODE -ne 0) { throw "ISCC failed: $LASTEXITCODE" }
+
+      - name: Install it and check that ISLORA starts
+        shell: pwsh
+        run: |
+          $ver = (Get-Content .github/installer/VERSION).Trim()
+          $p = Start-Process "build/Output/ISLORA_Setup_$ver.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -PassThru -Wait
+          if ($p.ExitCode -ne 0) { throw "setup exit code $($p.ExitCode)" }
+          $exe = "$env:LOCALAPPDATA\Programs\ISLORA\ISLORA.exe"
+          if (!(Test-Path $exe)) { throw "ISLORA.exe was not installed" }
+          Start-Sleep 4
+          if (!(Get-Process ISLORA -ErrorAction SilentlyContinue)) { Start-Process $exe; Start-Sleep 4 }
+          if (!(Get-Process ISLORA -ErrorAction SilentlyContinue)) { throw "ISLORA did not start" }
+          "ISLORA $ver installed and running"
+          Stop-Process -Name ISLORA -Force
+
+      - name: Portable archive, checksums, latest.json
+        shell: pwsh
+        run: |
+          $ver = (Get-Content .github/installer/VERSION).Trim()
+          New-Item -ItemType Directory out | Out-Null
+          Copy-Item "build/Output/ISLORA_Setup_$ver.exe" out/
+          New-Item -ItemType Directory pack/ISLORA -Force | Out-Null
+          foreach ($f in 'ISLORA.exe','EULA.txt','THIRD_PARTY_NOTICES.txt','PRIVACY.md') { Copy-Item "build/$f" pack/ISLORA/ }
+          Compress-Archive -Path pack/ISLORA -DestinationPath "out/ISLORA_${ver}_x64.zip" -CompressionLevel Optimal
+          $lines = @()
+          foreach ($f in Get-ChildItem out -File | Sort-Object Name) {
+            $lines += ((Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLower() + "  " + $f.Name)
+          }
+          [IO.File]::WriteAllText("$PWD/out/SHA256SUMS.txt", (($lines -join "`n") + "`n"))
+          $h = (Get-FileHash "out/ISLORA_Setup_$ver.exe" -Algorithm SHA256).Hash.ToLower()
+          $json = '{"version":"' + $ver + '","installer":"https://raw.githubusercontent.com/VizitSpace/islora/main/downloads/ISLORA_Setup_' + $ver + '.exe","sha256":"' + $h + '"}'
+          [IO.File]::WriteAllText("$PWD/out/latest.json", $json + "`n")
+          ($lines -join "`n") | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ISLORA_downloads
+          path: out/*
+
+      - name: Publish to downloads/
+        if: github.event_name != 'release'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force downloads | Out-Null
+          Get-ChildItem downloads -File | Where-Object { $_.Name -match '^ISLORA_' } | Remove-Item
+          Copy-Item out/* downloads/
+          git config user.name "ISLORA"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -A -f downloads
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { "nothing changed"; exit 0 }
+          git commit -m "Downloads for ISLORA $((Get-Content .github/installer/VERSION).Trim())"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Attach the files to the release (if it exists)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ver = (Get-Content .github/installer/VERSION).Trim()
+          gh release view "v$ver" --repo ${{ github.repository }} *> $null
+          if ($LASTEXITCODE -ne 0) { "Релиза v$ver ещё нет — файлы лежат в downloads/."; exit 0 }
+          gh release upload "v$ver" (Get-ChildItem out -File | ForEach-Object { $_.FullName }) --clobber --repo ${{ github.repository }}
