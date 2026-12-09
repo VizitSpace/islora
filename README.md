@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/x64%20%C2%B7%20x86%20%C2%B7%20ARM64-0A84FF?style=for-the-badge" alt="x64, x86, ARM64">
   <img src="https://img.shields.io/badge/%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F-%D0%BD%D0%B5%D1%82-3CF2B0?style=for-the-badge" alt="без телеметрии">
   <a href="https://github.com/VizitSpace/islora/releases"><img src="https://img.shields.io/github/downloads/VizitSpace/islora/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=FF9F0A&style=for-the-badge" alt="скачиваний"></a>
+  <a href="https://t.me/VizitSpace"><img src="https://img.shields.io/badge/Telegram-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B0-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
 <p align="center">
@@ -16,6 +17,8 @@
 
 <p align="center">
   <a href="https://github.com/VizitSpace/islora/releases/latest"><b>⬇&nbsp;&nbsp;Скачать ISLORA для Windows</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://t.me/VizitSpace"><b>💬&nbsp;&nbsp;Наша группа в Telegram</b></a>
 </p>
 
 ---
@@ -151,6 +154,27 @@
 а 🆕 погода (Open-Meteo) и тексты песен (LRCLIB) — только если вы сами их включили.
 Подробно — в [политике конфиденциальности](docs/PRIVACY.md).
 
+## 💬 Мы на связи
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://t.me/VizitSpace"><img src="https://img.shields.io/badge/Telegram-VizitSpace-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a><br>
+      <b>Наша группа в Telegram</b><br>
+      Новости, вопросы и идеи — пишите, что добавить в ISLORA<br>
+      <a href="https://t.me/VizitSpace">t.me/VizitSpace</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/VizitSpace/islora/releases/latest"><img src="https://img.shields.io/badge/GitHub-ISLORA-8B5CFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a><br>
+      <b>Страница на GitHub</b><br>
+      Загрузки, версии и описание<br>
+      <a href="https://github.com/VizitSpace/islora">github.com/VizitSpace/islora</a>
+    </td>
+  </tr>
+</table>
+
+Ссылки есть и в самой программе: **Настройки → О программе**.
+
 ## ❓ Вопросы
 
 **Остров закрывает вкладки браузера.** Перетащите его мышью в сторону 🆕 или выберите в покое «Полоску» либо «Скрыт».
@@ -171,7 +195,7 @@ Chrome, Edge, Firefox, Opera и Яндекс Браузер по умолчан�
 **ISLORA** — «живий острів» угорі екрана Windows, як Dynamic Island на iPhone: музика з обкладинкою й текстами пісень,
 гучність, яскравість, заряд батареї та навушників, мікрофон і камера, таймер, помодоро, секундомір, завантаження,
 буфер обміну, сповіщення, погода. Наведіть мишу — острів розкриється. Перетягніть — запам'ятає місце.
-Оновлення в один клік, 7 мов. [Завантажити](https://github.com/VizitSpace/islora/releases/latest). Без реклами й телеметрії.
+Оновлення в один клік, 7 мов. [Завантажити](https://github.com/VizitSpace/islora/releases/latest) · [Telegram](https://t.me/VizitSpace). Без реклами й телеметрії.
 
 <a id="english"></a>
 ### 🇬🇧 English
@@ -179,36 +203,36 @@ Chrome, Edge, Firefox, Opera и Яндекс Браузер по умолчан�
 **ISLORA** is a live island at the top of the Windows screen, like the iPhone's Dynamic Island: music with album art and
 lyrics, volume, brightness, laptop and headphone battery, microphone and camera dots, timer, pomodoro, stopwatch,
 downloads, clipboard, notifications and weather. Hover to open it, drag to move it. One-click updates, 7 languages.
-[Download](https://github.com/VizitSpace/islora/releases/latest). No ads, no telemetry.
+[Download](https://github.com/VizitSpace/islora/releases/latest) · [Telegram](https://t.me/VizitSpace). No ads, no telemetry.
 
 <a id="español"></a>
 ### 🇪🇸 Español
 
 **ISLORA** es una isla viva en la parte superior de la pantalla de Windows, como la Dynamic Island del iPhone: música con
 portada y letras, volumen, brillo, batería, auriculares, micrófono y cámara, temporizador, pomodoro, descargas,
-notificaciones y el tiempo. Actualizaciones con un clic, 7 idiomas. [Descargar](https://github.com/VizitSpace/islora/releases/latest).
+notificaciones y el tiempo. Actualizaciones con un clic, 7 idiomas. [Descargar](https://github.com/VizitSpace/islora/releases/latest) · [Telegram](https://t.me/VizitSpace).
 
 <a id="deutsch"></a>
 ### 🇩🇪 Deutsch
 
 **ISLORA** ist eine lebendige Insel oben am Windows-Bildschirm, wie die Dynamic Island des iPhone: Musik mit Cover und
 Songtexten, Lautstärke, Helligkeit, Akku, Kopfhörer, Mikrofon- und Kamerapunkte, Timer, Pomodoro, Downloads,
-Benachrichtigungen und Wetter. Updates mit einem Klick, 7 Sprachen. [Herunterladen](https://github.com/VizitSpace/islora/releases/latest).
+Benachrichtigungen und Wetter. Updates mit einem Klick, 7 Sprachen. [Herunterladen](https://github.com/VizitSpace/islora/releases/latest) · [Telegram](https://t.me/VizitSpace).
 
 <a id="português"></a>
 ### 🇧🇷 Português
 
 **ISLORA** é uma ilha viva no topo da tela do Windows, como a Dynamic Island do iPhone: música com capa e letras, volume,
 brilho, bateria, fones, microfone e câmera, temporizador, pomodoro, downloads, notificações e clima.
-Atualizações com um clique, 7 idiomas. [Baixar](https://github.com/VizitSpace/islora/releases/latest).
+Atualizações com um clique, 7 idiomas. [Baixar](https://github.com/VizitSpace/islora/releases/latest) · [Telegram](https://t.me/VizitSpace).
 
 <a id="中文"></a>
 ### 🇨🇳 中文
 
 **ISLORA** 是 Windows 屏幕顶部的灵动岛，就像 iPhone 的 Dynamic Island：音乐封面和歌词、音量、亮度、电池、耳机、
 麦克风和摄像头指示点、计时器、番茄钟、下载、通知和天气。一键更新，支持 7 种语言。
-[下载](https://github.com/VizitSpace/islora/releases/latest)。
+[下载](https://github.com/VizitSpace/islora/releases/latest) · [Telegram](https://t.me/VizitSpace)。
 
 ---
 
-<p align="center">© 2026 Олександр Коханчук · <a href="docs/EULA.txt">Лицензия</a> · <a href="docs/PRIVACY.md">Конфиденциальность</a></p>
+<p align="center">© 2026 Олександр Коханчук · <a href="https://t.me/VizitSpace">Telegram</a> · <a href="docs/EULA.txt">Лицензия</a> · <a href="docs/PRIVACY.md">Конфиденциальность</a></p>
