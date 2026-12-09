@@ -5,93 +5,139 @@
 <p align="center">
   <a href="https://github.com/VizitSpace/islora/releases/latest"><img src="https://img.shields.io/github/v/release/VizitSpace/islora?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=22D3EE&style=for-the-badge" alt="версия"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-8B5CFF?style=for-the-badge&logo=windows" alt="Windows 10, 11">
+  <img src="https://img.shields.io/badge/x64%20%C2%B7%20x86%20%C2%B7%20ARM64-0A84FF?style=for-the-badge" alt="x64, x86, ARM64">
   <img src="https://img.shields.io/badge/%D1%82%D0%B5%D0%BB%D0%B5%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%8F-%D0%BD%D0%B5%D1%82-3CF2B0?style=for-the-badge" alt="без телеметрии">
+  <a href="https://github.com/VizitSpace/islora/releases"><img src="https://img.shields.io/github/downloads/VizitSpace/islora/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&color=FF9F0A&style=for-the-badge" alt="скачиваний"></a>
 </p>
 
 <p align="center">
-  <b>Русский</b> · <a href="#українська">Українська</a> · <a href="#english">English</a>
+  <b>Русский</b> · <a href="#українська">Українська</a> · <a href="#english">English</a> · <a href="#español">Español</a> · <a href="#deutsch">Deutsch</a> · <a href="#português">Português</a> · <a href="#中文">中文</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/VizitSpace/islora/releases/latest"><b>⬇&nbsp;&nbsp;Скачать ISLORA для Windows</b></a>
 </p>
 
 ---
 
 ## Что это
 
-**ISLORA** — это «живой остров» вверху экрана Windows, как Dynamic Island на iPhone. Небольшая чёрная капсула
-сама показывает то, что происходит прямо сейчас: какая играет песня, громкость, таймер, загрузка файла,
-новое сообщение. Наведите на неё мышь, и она плавно раскроется с обложкой, перемоткой и кнопками.
+**ISLORA** — «живой остров» вверху экрана Windows, как Dynamic Island на iPhone. Маленькая чёрная капсула сама
+показывает то, что происходит прямо сейчас: какая играет песня, громкость, таймер, загрузка файла, новое сообщение.
+Наведите на неё мышь — и она плавно раскроется с обложкой, перемоткой и кнопками.
 
-<p align="center"><img src="docs/img/music-open.png" alt="Музыка в раскрытом острове" width="520"></p>
+<p align="center">
+  <img src="docs/img/demo.gif" alt="ISLORA в работе: музыка, громкость, таймер, сообщение" width="560">
+  <br><sub>Настоящая запись ISLORA: музыка → раскрытие → громкость → таймер вместе с музыкой → сообщение → наушники</sub>
+</p>
 
-## Скачать
+<p align="center"><img src="docs/img/poster-features.png" alt="Возможности ISLORA" width="100%"></p>
 
-**[⬇ Скачать ISLORA для Windows](https://github.com/VizitSpace/islora/releases/latest)** — файл `ISLORA_Setup_….exe`.
+## ⬇ Скачать и установить
 
-1. Запустите установщик и выберите язык.
-2. Если Windows покажет синее окно «Windows защитила компьютер», нажмите **Подробнее → Выполнить в любом случае**
-   (так Windows реагирует на любые новые программы без платной цифровой подписи).
-3. Остров появится вверху экрана, а значок — в трее рядом с часами.
+1. Откройте **[последний релиз](https://github.com/VizitSpace/islora/releases/latest)** и скачайте `ISLORA_Setup_….exe`.
+2. Запустите установщик и выберите язык.
+3. Если Windows покажет синее окно «Windows защитила компьютер», нажмите **Подробнее → Выполнить в любом случае**
+   (так Windows встречает любые новые программы без платной цифровой подписи).
+4. Остров появится вверху экрана, значок — в трее рядом с часами.
 
-Нужна Windows 10 (версия 1809 или новее) или Windows 11. Один установщик подходит для всех видов Windows:
-обычной 64-разрядной (x64), 32-разрядной (x86) и Windows на ARM. Есть и переносные версии без установки:
-`ISLORA_…_x64.zip`, `ISLORA_…_x86.zip`, `ISLORA_…_arm64.zip` в том же релизе.
+Нужна Windows 10 (1809 или новее) или Windows 11. Один установщик подходит для всех видов Windows: обычной 64-разрядной
+(x64), 32-разрядной (x86) и Windows на ARM. Без установки — переносные архивы `ISLORA_…_x64.zip`, `…_x86.zip`, `…_arm64.zip`.
 
-## Что умеет
+> Пункты с меткой 🆕 появятся в версии **1.2** — она уже готовится.
+
+## ✨ Что умеет
+
+### В острове
 
 | | |
 |---|---|
 | 🎵 **Музыка и видео** | Spotify, браузеры (YouTube, Яндекс Музыка, VK), Media Player, AIMP, Telegram и другие плееры. Обложка, исполнитель, перемотка по клику, пауза, следующий трек. Остров светится цветом обложки. |
+| 🎤 **Текст песен** 🆕 | Текущая строчка песни прямо в острове, как караоке (по желанию). |
 | 🔊 **Громкость** | Красивая полоска вместо системной. Колёсико мыши над островом меняет громкость, клик выключает звук. Выбор устройства: колонки, наушники, монитор — в один клик. |
 | ☀️ **Яркость** | Когда меняете яркость экрана ноутбука. |
-| 🔋 **Батарея** | Подключили или отключили зарядку, низкий заряд. |
+| 🔋 **Батарея** | Зарядка подключена или отключена, низкий заряд. |
 | 🎧 **Наушники и Bluetooth** | Заряд при подключении и предупреждение, когда садится. |
-| ⏱ **Таймер** | Быстрый таймер на 1, 5, 10 или 25 минут прямо в острове, пауза, +1 минута. |
+| 🟠🟢 **Микрофон и камера** 🆕 | Оранжевая и зелёная точки рядом с островом, пока какая-то программа слушает или снимает — как на iPhone. |
+| ⏱ **Таймер, помодоро, секундомер** | Быстрый таймер на 1, 5, 10 или 25 минут прямо в острове, пауза, +1 минута. 🆕 Помодоро (фокус и перерывы) и секундомер. |
+| 🌙 **Не беспокоить** 🆕 | На 30 минут, 1 или 2 часа: уведомления и «Скопировано» молчат. |
 | ⬇️ **Загрузки** | Файл качается — видно имя и скорость. Скачался — клик открывает папку. |
 | 📋 **Буфер обмена** | Короткое «Скопировано» и история последних 10 записей (по желанию). Пароли не показываются. |
-| 💬 **Уведомления** | Сообщения Telegram, Discord, почты и других программ — в острове (с разрешения Windows). |
-| 🔄 **Обновления** | ISLORA сама сообщает о новой версии и обновляется в один клик. |
+| 💬 **Уведомления** | Сообщения Telegram, Discord, почты и других программ — в острове (с разрешения Windows). 🆕 Несколько подряд — со счётчиком. |
+| 🌤 **Погода и часы** 🆕 | Температура в открытом острове, а в стиле «Часы» — время и погода прямо в спокойном острове (по желанию). |
 
 Если происходит сразу два дела (например, играет музыка и идёт таймер), рядом с островом появляется маленький кружок со вторым.
 
 <p align="center">
-  <img src="docs/img/timer-bubble.png" alt="Таймер и музыка" width="420"><br>
-  <img src="docs/img/volume.png" alt="Громкость" width="420"><br>
-  <img src="docs/img/notification.png" alt="Уведомление" width="420">
+  <img src="docs/img/music-open.png" alt="Музыка в открытом острове" width="440">
+  <img src="docs/img/home.png" alt="Открытый остров: часы, таймеры, помодоро" width="440">
+</p>
+<p align="center">
+  <img src="docs/img/timer-bubble.png" alt="Таймер и музыка" width="300">
+  <img src="docs/img/pomodoro.png" alt="Помодоро" width="300">
+  <img src="docs/img/notification.png" alt="Уведомление" width="440">
 </p>
 
-## Как пользоваться
+### 🔄 Обновление в один клик 🆕
 
-- **Навести мышь** на остров — он раскроется. Убрать мышь — закроется.
-- **Колёсико** над островом — громкость. **Средняя кнопка** — пауза музыки.
-- **Правый клик** — меню: настройки, таймеры, «Скрыть на 1 час», выход.
-- В играх и полноэкранном видео остров прячется сам.
-
-## Настройки
-
-Клик по значку в трее открывает настройки: стиль (чёрный, стекло, светлый), цвет подсветки (от обложки или свой),
-размер, отступ сверху, сдвиг вбок (если мешает вкладкам браузера), монитор, вид в покое (капсула, полоска или скрыт)
-и включение каждой активности.
-
-**Языки:** русский (по умолчанию), українська, English — меняются в «Общие → Язык». Язык, выбранный в установщике,
-сразу становится языком программы.
-
-<p align="center"><img src="docs/img/settings.png" alt="Настройки ISLORA" width="720"></p>
+Когда выходит новая версия, ISLORA сама сообщает об этом в острове и в настройках («Поведение → Обновления»)
+и показывает, что изменилось. Нажмите **«Обновить»** — программа сама скачает новую версию, проверит её
+по контрольной сумме, тихо установит и запустится снова. Ничего не нужно искать и скачивать на GitHub.
 
 <p align="center">
-  <img src="docs/img/home.png" alt="Открытый остров: часы и быстрый таймер" width="420"><br>
-  <img src="docs/img/glass.png" alt="Стиль «Стекло»" width="420"><br>
-  <img src="docs/img/light.png" alt="Светлый стиль" width="420">
+  <img src="docs/img/update.png" alt="Доступно обновление" width="420"><br>
+  <img src="docs/img/updated.png" alt="ISLORA обновлена" width="320">
 </p>
 
-## Приватность
+### 🌍 7 языков 🆕
+
+Русский, українська, English, Español, Deutsch, Português, 中文. Язык выбирается сам по языку Windows
+или вручную в «Настройки → Поведение → Язык».
+
+## 🖱 Как пользоваться
+
+| Действие | Что происходит |
+|---|---|
+| **Навести мышь** на остров | Он раскроется: обложка, перемотка, таймеры, «Не беспокоить». Убрали мышь — закроется. |
+| **Перетащить** 🆕 | Зажмите остров и двигайте — он запомнит новое место. Вернуть: правый клик → «Вернуть остров на место». |
+| **Колёсико** над островом | Громкость. **Средняя кнопка** — пауза музыки. |
+| **Правый клик** | Меню: настройки, таймеры, помодоро, секундомер, «Не беспокоить», «Скрыть на 1 час», выход. |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>I</kbd> 🆕 | Спрятать или показать остров. |
+
+В играх и полноэкранном видео остров прячется сам.
+
+## 🎨 Внешний вид
+
+Стили **чёрный** (как на iPhone), **стекло** и **светлый**, цвет подсветки от обложки или свой (10 цветов и любой
+другой), размер, отступ сверху, монитор. В покое остров может быть капсулой, 🆕 часами с погодой, тонкой полоской
+или совсем скрыт. 🆕 Можно **пристыковать** его к краю экрана и включить мягкое **сияние в покое**.
+
+<p align="center">
+  <img src="docs/img/glass.png" alt="Стиль «Стекло»" width="420">
+  <img src="docs/img/light.png" alt="Светлый стиль" width="420">
+</p>
+<p align="center">
+  <img src="docs/img/docked.png" alt="Пристыкован к краю" width="420">
+  <img src="docs/img/glow.png" alt="Сияние в покое" width="220">
+  <img src="docs/img/clock.png" alt="Часы в покое" width="200">
+</p>
+
+## ⚙ Настройки
+
+Клик по значку в трее открывает настройки — отдельное окно программы, а не страница в браузере.
+
+<p align="center"><img src="docs/img/settings.png" alt="Настройки ISLORA" width="760"></p>
+
+## 🔒 Приватность
 
 Нет рекламы, телеметрии и учётных записей. Музыка, уведомления и буфер обмена только показываются и нигде не
-сохраняются. В интернет ISLORA обращается лишь для проверки обновлений (раз в 12 часов, можно выключить).
+сохраняются. В интернет ISLORA обращается лишь для проверки обновлений (раз в 12 часов, можно выключить),
+а 🆕 погода (Open-Meteo) и тексты песен (LRCLIB) — только если вы сами их включили.
 Подробно — в [политике конфиденциальности](docs/PRIVACY.md).
 
-## Вопросы
+## ❓ Вопросы
 
-**Остров закрывает вкладки браузера.** Настройки → Внешний вид → «Сдвиг по горизонтали» или «Отступ сверху»,
-либо вид в покое «Полоска» или «Скрыт».
+**Остров закрывает вкладки браузера.** Перетащите его мышью в сторону 🆕 или выберите в покое «Полоску» либо «Скрыт».
 
 **Не видно музыку из браузера.** Браузер должен показывать её в системных медиа-элементах Windows (так делают
 Chrome, Edge, Firefox, Opera и Яндекс Браузер по умолчанию).
@@ -99,27 +145,53 @@ Chrome, Edge, Firefox, Opera и Яндекс Браузер по умолчан�
 **Системное окно громкости тоже появляется.** В Windows 10 его можно скрыть: Настройки → Активности →
 «Скрывать системное окно громкости». В Windows 11 Windows этого не позволяет.
 
-**Как удалить.** Параметры Windows → Приложения → ISLORA → Удалить.
+**Как удалить.** Параметры Windows → Приложения → ISLORA → Удалить (🆕 или «Настройки → Поведение → Удалить ISLORA»).
 
 ---
 
 <a id="українська"></a>
-## Українська
+### 🇺🇦 Українська
 
-**ISLORA** — «живий острів» угорі екрана Windows, як Dynamic Island на iPhone. Показує музику з обкладинкою,
-гучність, яскравість, заряд батареї та навушників, таймер, завантаження, скопійований текст і сповіщення.
-Наведіть мишу — острів плавно розкриється з кнопками керування. Колесо миші над островом змінює гучність,
-правий клік відкриває меню. [Завантажити](https://github.com/VizitSpace/islora/releases/latest).
-Без реклами й телеметрії.
+**ISLORA** — «живий острів» угорі екрана Windows, як Dynamic Island на iPhone: музика з обкладинкою й текстами пісень,
+гучність, яскравість, заряд батареї та навушників, мікрофон і камера, таймер, помодоро, секундомір, завантаження,
+буфер обміну, сповіщення, погода. Наведіть мишу — острів розкриється. Перетягніть — запам'ятає місце.
+Оновлення в один клік, 7 мов. [Завантажити](https://github.com/VizitSpace/islora/releases/latest). Без реклами й телеметрії.
 
 <a id="english"></a>
-## English
+### 🇬🇧 English
 
-**ISLORA** is a live island at the top of the Windows screen, like the iPhone's Dynamic Island. It shows music
-with the album art, volume, brightness, laptop and headphone battery, a timer, downloads, copied text and
-notifications. Hover over it and it smoothly opens with controls. The mouse wheel over the island changes the
-volume, a right click opens the menu. [Download](https://github.com/VizitSpace/islora/releases/latest).
-No ads, no telemetry.
+**ISLORA** is a live island at the top of the Windows screen, like the iPhone's Dynamic Island: music with album art and
+lyrics, volume, brightness, laptop and headphone battery, microphone and camera dots, timer, pomodoro, stopwatch,
+downloads, clipboard, notifications and weather. Hover to open it, drag to move it. One-click updates, 7 languages.
+[Download](https://github.com/VizitSpace/islora/releases/latest). No ads, no telemetry.
+
+<a id="español"></a>
+### 🇪🇸 Español
+
+**ISLORA** es una isla viva en la parte superior de la pantalla de Windows, como la Dynamic Island del iPhone: música con
+portada y letras, volumen, brillo, batería, auriculares, micrófono y cámara, temporizador, pomodoro, descargas,
+notificaciones y el tiempo. Actualizaciones con un clic, 7 idiomas. [Descargar](https://github.com/VizitSpace/islora/releases/latest).
+
+<a id="deutsch"></a>
+### 🇩🇪 Deutsch
+
+**ISLORA** ist eine lebendige Insel oben am Windows-Bildschirm, wie die Dynamic Island des iPhone: Musik mit Cover und
+Songtexten, Lautstärke, Helligkeit, Akku, Kopfhörer, Mikrofon- und Kamerapunkte, Timer, Pomodoro, Downloads,
+Benachrichtigungen und Wetter. Updates mit einem Klick, 7 Sprachen. [Herunterladen](https://github.com/VizitSpace/islora/releases/latest).
+
+<a id="português"></a>
+### 🇧🇷 Português
+
+**ISLORA** é uma ilha viva no topo da tela do Windows, como a Dynamic Island do iPhone: música com capa e letras, volume,
+brilho, bateria, fones, microfone e câmera, temporizador, pomodoro, downloads, notificações e clima.
+Atualizações com um clique, 7 idiomas. [Baixar](https://github.com/VizitSpace/islora/releases/latest).
+
+<a id="中文"></a>
+### 🇨🇳 中文
+
+**ISLORA** 是 Windows 屏幕顶部的灵动岛，就像 iPhone 的 Dynamic Island：音乐封面和歌词、音量、亮度、电池、耳机、
+麦克风和摄像头指示点、计时器、番茄钟、下载、通知和天气。一键更新，支持 7 种语言。
+[下载](https://github.com/VizitSpace/islora/releases/latest)。
 
 ---
 

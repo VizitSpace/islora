@@ -12,7 +12,10 @@
 Ничего из этого не записывается на диск и не отправляется в интернет.
 
 ## Что ISLORA отправляет в интернет
-Только проверку обновлений: раз в 12 часов программа скачивает небольшой файл `latest.json` с GitHub (VizitSpace/islora). Это можно выключить в настройках («Общие → Проверять обновления»).
+- **Проверка обновлений:** раз в 12 часов программа скачивает небольшой файл `latest.json` с GitHub (VizitSpace/islora), а установщик — только когда вы нажали «Обновить». Проверку можно выключить («Поведение → Обновления»).
+- **Погода** (только если включена): название вашего города уходит в Open-Meteo (open-meteo.com), чтобы узнать его координаты и температуру.
+- **Тексты песен** (только если включены): название песни и исполнитель уходят в LRCLIB (lrclib.net).
+- **Микрофон и камера:** ISLORA только читает из Windows, какая программа ими пользуется, и ничего не слушает и не снимает.
 
 ## Что хранится на компьютере
 - `%APPDATA%\ISLORA\config.json` — ваши настройки.
@@ -23,4 +26,4 @@
 
 ---
 
-**In short:** ISLORA works only on your computer. No ads, no telemetry, no accounts. Music, notifications and clipboard contents are shown in the island and never stored or sent anywhere. The only network request is the update check (a small `latest.json` from GitHub every 12 hours), which can be turned off in the settings.
+**In short:** ISLORA works only on your computer. No ads, no telemetry, no accounts. Music, notifications and clipboard contents are shown in the island and never stored or sent anywhere. Network use: the update check (a small `latest.json` from GitHub every 12 hours, can be turned off) and — only if you turn them on — weather (your city goes to Open-Meteo) and song lyrics (the song title goes to LRCLIB).
