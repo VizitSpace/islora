@@ -1,5 +1,64 @@
 [
  {
+  "v": "1.2.1",
+  "ru": [
+   "В «О программе» — наша группа в Telegram и страница на GitHub: всё открывается одним кликом.",
+   "Кнопка полки в открытом острове больше не закрывает другие кнопки.",
+   "Длинные имена файлов на полке аккуратно сокращаются, расширение остаётся видно.",
+   "Микшер: правильный размер, у программ без звука виден их уровень, «+N», если программ больше семи.",
+   "Сообщение в маленьком острове: имя жирным, текст обычным.",
+   "Исправлены мелкие недочёты в настройках и примерах."
+  ],
+  "uk": [
+   "У «Про програму» — наша група в Telegram і сторінка на GitHub: усе відкривається одним кліком.",
+   "Кнопка полиці у відкритому острові більше не закриває інші кнопки.",
+   "Довгі назви файлів на полиці акуратно скорочуються, розширення лишається видно.",
+   "Мікшер: правильний розмір, у програм без звуку видно їхній рівень, «+N», якщо програм більше семи.",
+   "Повідомлення в маленькому острові: ім’я жирним, текст звичайним.",
+   "Виправлено дрібні недоліки в налаштуваннях і прикладах."
+  ],
+  "en": [
+   "About now has our Telegram group and the GitHub page, each one click away.",
+   "The shelf button in the open island no longer covers other buttons.",
+   "Long file names on the shelf are shortened neatly and keep their extension.",
+   "Mixer: the right size, muted apps still show their level, and “+N” when there are more than seven apps.",
+   "A message in the small island: the name in bold, the text in regular type.",
+   "Small fixes in the settings and the examples."
+  ],
+  "es": [
+   "En Acerca de: nuestro grupo de Telegram y la página de GitHub, a un clic.",
+   "El botón del estante en la isla abierta ya no tapa otros botones.",
+   "Los nombres largos de archivos en el estante se acortan con cuidado y conservan la extensión.",
+   "Mezclador: tamaño correcto, las apps silenciadas muestran su nivel y «+N» si hay más de siete.",
+   "Mensaje en la isla pequeña: el nombre en negrita, el texto normal.",
+   "Pequeñas correcciones en los ajustes y los ejemplos."
+  ],
+  "de": [
+   "Über: unsere Telegram-Gruppe und die GitHub-Seite, jeweils mit einem Klick.",
+   "Die Ablage-Schaltfläche in der offenen Insel verdeckt keine anderen Schaltflächen mehr.",
+   "Lange Dateinamen in der Ablage werden sauber gekürzt, die Endung bleibt sichtbar.",
+   "Mixer: richtige Größe, stummgeschaltete Apps zeigen ihren Pegel, „+N“ bei mehr als sieben Apps.",
+   "Nachricht in der kleinen Insel: Name fett, Text normal.",
+   "Kleine Korrekturen in den Einstellungen und Beispielen."
+  ],
+  "pt": [
+   "Em Sobre: nosso grupo no Telegram e a página no GitHub, a um clique.",
+   "O botão da prateleira na ilha aberta não cobre mais outros botões.",
+   "Nomes longos de arquivos na prateleira são encurtados com cuidado e mantêm a extensão.",
+   "Mixer: tamanho certo, apps sem som mostram o nível e “+N” quando há mais de sete.",
+   "Mensagem na ilha pequena: o nome em negrito, o texto normal.",
+   "Pequenas correções nas configurações e nos exemplos."
+  ],
+  "zh": [
+   "“关于”中新增我们的 Telegram 群组和 GitHub 页面，一键打开。",
+   "展开的灵动岛中，文件架按钮不再遮挡其他按钮。",
+   "文件架上的长文件名会整齐缩短，并保留扩展名。",
+   "混音器：尺寸正确，静音应用也显示音量，超过七个应用时显示“+N”。",
+   "小灵动岛中的消息：名字加粗，正文常规。",
+   "修复了设置和示例中的小问题。"
+  ]
+ },
+ {
   "v": "1.2.0",
   "ru": [
    "7 языков: русский, украинский, английский, испанский, немецкий, португальский и китайский. Язык выбирается сам по Windows или в «Настройки → Поведение → Язык».",
