@@ -1,5 +1,92 @@
 [
  {
+  "v": "1.4.0",
+  "ru": [
+   "Новый раздел «Порядок»: кнопки инструментов, строки главного экрана и закладки можно расставить как удобно — перетаскиванием или стрелками.",
+   "Можно выбрать, что важнее показывать, когда одновременно идут музыка, таймер и загрузка.",
+   "Темы: шесть готовых видов острова в один клик и сохранение своего под именем.",
+   "Тонкая настройка: плотность фона, скругление углов и размер букв.",
+   "Погода подробно: нажмите на погоду в острове — прогноз по часам и на 5 дней.",
+   "Копия настроек: сохраните настройки и заметки в файл и загрузите на другом компьютере.",
+   "Остров можно закрепить на нужном мониторе.",
+   "Частые программы рядом с закладками (по желанию; считается только на вашем компьютере).",
+   "Таймеры, режимы и строку нагрузки на главном экране можно скрыть.",
+   "Исправлены значки дождя и снега в погоде."
+  ],
+  "uk": [
+   "Новий розділ «Порядок»: кнопки інструментів, рядки головного екрана й закладки можна розставити як зручно — перетягуванням або стрілками.",
+   "Можна вибрати, що важливіше показувати, коли одночасно йдуть музика, таймер і завантаження.",
+   "Теми: шість готових виглядів острова в один клік і збереження свого під іменем.",
+   "Тонке налаштування: щільність фону, заокруглення кутів і розмір літер.",
+   "Погода докладно: натисніть на погоду в острові — прогноз по годинах і на 5 днів.",
+   "Копія налаштувань: збережіть налаштування й нотатки у файл і завантажте на іншому комп’ютері.",
+   "Острів можна закріпити на потрібному моніторі.",
+   "Часті програми поруч із закладками (за бажанням; рахується лише на вашому комп’ютері).",
+   "Таймери, режими й рядок навантаження на головному екрані можна сховати.",
+   "Виправлено значки дощу та снігу в погоді."
+  ],
+  "en": [
+   "A new Order section: put the tool buttons, the rows of the home page and the bookmarks the way you like, by dragging or with the arrows.",
+   "Choose what leads the island when music, a timer and a download go on together.",
+   "Themes: six ready looks of the island in one click, and your own saved under a name.",
+   "Fine look: background density, corner roundness and the size of the letters.",
+   "Weather in full: click the weather in the island for the forecast by the hour and for 5 days.",
+   "A copy of the settings: save the settings and the notes to a file and load them on another computer.",
+   "The island can stay on the screen you pick.",
+   "Frequent programs beside the bookmarks (optional; counted only on your computer).",
+   "The timers, the modes and the load line of the home page can be hidden.",
+   "Fixed the rain and snow icons of the weather."
+  ],
+  "es": [
+   "Nueva sección Orden: coloca los botones de herramientas, las filas de la pantalla principal y los marcadores como prefieras, arrastrando o con las flechas.",
+   "Elige qué va primero cuando coinciden la música, un temporizador y una descarga.",
+   "Temas: seis aspectos listos de la isla con un clic y el tuyo guardado con un nombre.",
+   "Ajuste fino: densidad del fondo, redondez de las esquinas y tamaño de la letra.",
+   "El tiempo en detalle: pulsa el tiempo en la isla para ver el pronóstico por horas y de 5 días.",
+   "Copia de los ajustes: guarda los ajustes y las notas en un archivo y cárgalos en otro equipo.",
+   "La isla puede quedarse en la pantalla que elijas.",
+   "Programas frecuentes junto a los marcadores (opcional; se cuenta solo en tu equipo).",
+   "Los temporizadores, los modos y la línea de carga de la pantalla principal se pueden ocultar.",
+   "Corregidos los iconos de lluvia y nieve del tiempo."
+  ],
+  "de": [
+   "Neuer Bereich „Reihenfolge“: Werkzeug-Tasten, Zeilen der Startseite und Lesezeichen nach Wunsch anordnen – per Ziehen oder mit den Pfeilen.",
+   "Wähle, was Vorrang hat, wenn Musik, Timer und Download gleichzeitig laufen.",
+   "Designs: sechs fertige Looks der Insel mit einem Klick und der eigene unter einem Namen gespeichert.",
+   "Feinschliff: Dichte des Hintergrunds, Eckenrundung und Schriftgröße.",
+   "Wetter im Detail: Ein Klick auf das Wetter in der Insel zeigt die Vorhersage nach Stunden und für 5 Tage.",
+   "Kopie der Einstellungen: Einstellungen und Notizen in eine Datei speichern und auf einem anderen Computer laden.",
+   "Die Insel kann auf dem gewählten Bildschirm bleiben.",
+   "Häufige Programme neben den Lesezeichen (optional; nur auf deinem Computer gezählt).",
+   "Timer, Modi und die Auslastungszeile der Startseite lassen sich ausblenden.",
+   "Regen- und Schneesymbole des Wetters korrigiert."
+  ],
+  "pt": [
+   "Nova seção Ordem: organize os botões de ferramentas, as linhas da tela inicial e os favoritos como quiser, arrastando ou com as setas.",
+   "Escolha o que vem primeiro quando música, temporizador e download acontecem juntos.",
+   "Temas: seis visuais prontos da ilha em um clique e o seu salvo com um nome.",
+   "Ajuste fino: densidade do fundo, arredondamento dos cantos e tamanho das letras.",
+   "Tempo em detalhe: clique no tempo na ilha para ver a previsão por hora e de 5 dias.",
+   "Cópia das configurações: salve as configurações e as notas em um arquivo e carregue em outro computador.",
+   "A ilha pode ficar na tela que você escolher.",
+   "Programas frequentes ao lado dos favoritos (opcional; contado apenas no seu computador).",
+   "Os temporizadores, os modos e a linha de carga da tela inicial podem ser ocultados.",
+   "Corrigidos os ícones de chuva e neve do tempo."
+  ],
+  "zh": [
+   "新增「排序」页面：通过拖动或箭头，按自己的习惯排列工具按钮、主页各行和书签。",
+   "当音乐、计时器和下载同时进行时，可以选择优先显示哪一项。",
+   "主题：六种现成的灵动岛外观一键应用，也可以为自己的外观命名并保存。",
+   "细节调整：背景不透明度、圆角大小和文字大小。",
+   "详细天气：点按灵动岛中的天气，查看逐小时和 5 天预报。",
+   "设置备份：将设置和笔记保存为文件，并在另一台电脑上加载。",
+   "灵动岛可以固定在你选择的显示器上。",
+   "书签旁显示常用程序（可选；仅在本机统计）。",
+   "主页上的计时器、模式和负载行可以隐藏。",
+   "修复了天气中雨和雪的图标。"
+  ]
+ },
+ {
   "v": "1.3.0",
   "ru": [
    "Заметки и дела прямо в острове: пишите с клавиатуры, отмечайте сделанное.",
