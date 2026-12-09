@@ -83,8 +83,15 @@ jobs:
           }
           [IO.File]::WriteAllText("$PWD/out/SHA256SUMS.txt", (($lines -join "`n") + "`n"))
           $h = (Get-FileHash "out/ISLORA_Setup_$ver.exe" -Algorithm SHA256).Hash.ToLower()
-          $json = '{"version":"' + $ver + '","installer":"https://raw.githubusercontent.com/VizitSpace/islora/main/downloads/ISLORA_Setup_' + $ver + '.exe","sha256":"' + $h + '"}'
-          [IO.File]::WriteAllText("$PWD/out/latest.json", $json + "`n")
+          $info = [ordered]@{
+            version   = $ver
+            installer = "https://raw.githubusercontent.com/VizitSpace/islora/main/downloads/ISLORA_Setup_$ver.exe"
+            sha256    = $h
+          }
+          if (Test-Path .github/installer/notes.json) {
+            $info.notes = @(Get-Content .github/installer/notes.json -Raw -Encoding utf8 | ConvertFrom-Json)
+          }
+          [IO.File]::WriteAllText("$PWD/out/latest.json", ($info | ConvertTo-Json -Depth 6 -Compress) + "`n", [Text.UTF8Encoding]::new($false))
           ($lines -join "`n") | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
 
       - uses: actions/upload-artifact@v6
