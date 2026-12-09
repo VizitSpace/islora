@@ -1,5 +1,71 @@
 [
  {
+  "v": "1.5.0",
+  "ru": [
+   "Список уведомлений: колокольчик в острове показывает ожидающие уведомления по программам; крестик убирает одно, программу или всё сразу — и из центра Windows.",
+   "Быстрый поиск с калькулятором: программы, настройки Windows, недавние файлы и примеры вроде 12*3+4.",
+   "Куда идёт звук: в микшере видны колонки и наушники, переключение в один клик.",
+   "Новые переключатели: «В самолёте», «Мощность», «Проекция», «Эмодзи», а также ползунки громкости и яркости.",
+   "Календарь на месяц: листание, точки в дни встреч, встречи выбранного дня.",
+   "Проверка интернета: строка на главном экране показывает, есть ли связь и как быстро она отвечает (по желанию).",
+   "Исправлено: остров мог остаться пустым, если его содержимое исчезало и тут же появлялось снова."
+  ],
+  "uk": [
+   "Список сповіщень: дзвіночок в острові показує сповіщення, що чекають, за програмами; хрестик прибирає одне, програму або все одразу — і з центру Windows.",
+   "Швидкий пошук із калькулятором: програми, налаштування Windows, нещодавні файли та приклади на кшталт 12*3+4.",
+   "Куди йде звук: у мікшері видно колонки й навушники, перемикання в один клік.",
+   "Нові перемикачі: «У літаку», «Потужність», «Проєкція», «Емодзі», а також повзунки гучності та яскравості.",
+   "Календар на місяць: гортання, крапки в дні зустрічей, зустрічі вибраного дня.",
+   "Перевірка інтернету: рядок на головному екрані показує, чи є зв’язок і як швидко він відповідає (за бажанням).",
+   "Виправлено: острів міг залишитися порожнім, якщо його вміст зникав і одразу з’являвся знову."
+  ],
+  "en": [
+   "A list of notifications: the bell in the island shows what is waiting, by program; the cross removes one, a program or all of them, from the Windows centre too.",
+   "Quick search with a calculator: programs, Windows settings, recent files and sums like 12*3+4.",
+   "Where the sound goes: the mixer lists speakers and headphones; one click switches.",
+   "New switches: Airplane, Performance, Project, Emoji, and sliders for the volume and the brightness.",
+   "A month in the calendar: turn the pages, dots on days with meetings, the meetings of the day you pick.",
+   "Internet check: a line on the home page shows whether the internet is there and how fast it answers (optional).",
+   "Fixed: the island could stay empty when its content left and came back at once."
+  ],
+  "es": [
+   "Lista de notificaciones: la campana de la isla muestra lo pendiente por programa; la cruz quita una, un programa o todas, también del centro de Windows.",
+   "Búsqueda rápida con calculadora: programas, ajustes de Windows, archivos recientes y cuentas como 12*3+4.",
+   "Por dónde sale el sonido: el mezclador muestra altavoces y auriculares; se cambia con un clic.",
+   "Nuevos interruptores: Avión, Rendimiento, Proyectar, Emojis, y controles de volumen y brillo.",
+   "El mes en el calendario: pasa las páginas, puntos en los días con reuniones y las reuniones del día elegido.",
+   "Comprobación de internet: una línea en la pantalla principal muestra si hay conexión y lo rápido que responde (opcional).",
+   "Corregido: la isla podía quedarse vacía si su contenido desaparecía y volvía enseguida."
+  ],
+  "de": [
+   "Liste der Mitteilungen: Die Glocke in der Insel zeigt Wartendes nach Programm; das Kreuz entfernt eine, ein Programm oder alle, auch aus dem Windows-Center.",
+   "Schnellsuche mit Rechner: Programme, Windows-Einstellungen, zuletzt geöffnete Dateien und Rechnungen wie 12*3+4.",
+   "Wohin der Ton geht: Der Mixer zeigt Lautsprecher und Kopfhörer; ein Klick wechselt.",
+   "Neue Schalter: Flugmodus, Leistung, Projizieren, Emojis sowie Regler für Lautstärke und Helligkeit.",
+   "Monatsansicht im Kalender: blättern, Punkte an Tagen mit Terminen, Termine des gewählten Tages.",
+   "Internet-Prüfung: Eine Zeile auf der Startseite zeigt, ob das Internet da ist und wie schnell es antwortet (optional).",
+   "Behoben: Die Insel konnte leer bleiben, wenn ihr Inhalt verschwand und sofort zurückkam."
+  ],
+  "pt": [
+   "Lista de notificações: o sino na ilha mostra o que está à espera, por programa; o X remove uma, um programa ou todas, também da central do Windows.",
+   "Busca rápida com calculadora: programas, configurações do Windows, arquivos recentes e contas como 12*3+4.",
+   "Por onde sai o som: o mixer mostra alto-falantes e fones; um clique troca.",
+   "Novos atalhos: Avião, Desempenho, Projetar, Emojis, e controles de volume e brilho.",
+   "O mês no calendário: navegue pelos meses, pontos nos dias com reuniões e as reuniões do dia escolhido.",
+   "Verificação da internet: uma linha na tela inicial mostra se há conexão e a rapidez da resposta (opcional).",
+   "Corrigido: a ilha podia ficar vazia quando o conteúdo sumia e voltava logo em seguida."
+  ],
+  "zh": [
+   "通知列表：灵动岛中的铃铛按程序显示等待中的通知；点按叉号可移除一条、一个程序的或全部通知，同时从 Windows 通知中心移除。",
+   "带计算器的快速搜索：程序、Windows 设置、最近的文件，以及 12*3+4 这样的算式。",
+   "声音输出：混音器中列出扬声器和耳机，一键切换。",
+   "新增开关：飞行模式、高性能、投影、表情，以及音量和亮度滑块。",
+   "月历：可翻页，有会议的日期带圆点，可查看所选日期的会议。",
+   "网络检查：主页上的一行显示是否有网络以及响应速度（可选）。",
+   "修复：内容消失后立即重新出现时，灵动岛可能保持空白。"
+  ]
+ },
+ {
   "v": "1.4.0",
   "ru": [
    "Новый раздел «Порядок»: кнопки инструментов, строки главного экрана и закладки можно расставить как удобно — перетаскиванием или стрелками.",
