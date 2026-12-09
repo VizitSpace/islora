@@ -6,7 +6,7 @@
 - **Музыка и видео** — название, исполнитель и обложка из системных медиа-элементов Windows.
 - **Громкость, яркость, батарея, Bluetooth-устройства** — уровни, которые сообщает Windows.
 - **Загрузки** — имена и размеры файлов, которые сейчас скачиваются в папку «Загрузки».
-- **Буфер обмена** (если включено) — короткий фрагмент скопированного. Пароли, помеченные менеджерами паролей, пропускаются. История хранится только в памяти и исчезает при закрытии программы.
+- **Буфер обмена** (если включено) — короткий фрагмент скопированного. Пароли, помеченные менеджерами паролей, пропускаются. Тексты истории хранятся только в памяти и исчезают при закрытии программы. Картинки из буфера и снимки экрана лежат во временной папке `clips` и удаляются при следующем запуске; закреплённые вами записи сохраняются, пока вы их не открепите.
 - **Уведомления** (если включено и разрешено в Windows) — текст уведомления на несколько секунд.
 
 Ничего из этого не записывается на диск и не отправляется в интернет.
@@ -15,10 +15,13 @@
 - **Проверка обновлений:** раз в 12 часов программа скачивает небольшой файл `latest.json` с GitHub (VizitSpace/islora), а установщик — только когда вы нажали «Обновить». Проверку можно выключить («Поведение → Обновления»).
 - **Погода** (только если включена): название вашего города уходит в Open-Meteo (open-meteo.com), чтобы узнать его координаты и температуру.
 - **Тексты песен** (только если включены): название песни и исполнитель уходят в LRCLIB (lrclib.net).
+- **Календарь** (только если включён): программа скачивает ваш календарь по ссылке, которую вы сами вставили в настройки. Больше ссылка никуда не передаётся.
 - **Микрофон и камера:** ISLORA только читает из Windows, какая программа ими пользуется, и ничего не слушает и не снимает.
 
 ## Что хранится на компьютере
 - `%APPDATA%\ISLORA\config.json` — ваши настройки.
+- `%APPDATA%\ISLORA\notes.json`, `shelf.json`, `clippins.json`, `notifyapps.json` — ваши заметки, список файлов на полке, закреплённые записи буфера и названия программ, присылавших уведомления.
+- `%APPDATA%\ISLORA\clips` — временные картинки из буфера обмена.
 - `%APPDATA%\ISLORA\islora.log` — короткий журнал работы (без музыки, уведомлений и буфера обмена).
 - `%LOCALAPPDATA%\ISLORA\WebView2` — служебная папка окна настроек.
 
@@ -26,4 +29,4 @@
 
 ---
 
-**In short:** ISLORA works only on your computer. No ads, no telemetry, no accounts. Music, notifications and clipboard contents are shown in the island and never stored or sent anywhere. Network use: the update check (a small `latest.json` from GitHub every 12 hours, can be turned off) and — only if you turn them on — weather (your city goes to Open-Meteo) and song lyrics (the song title goes to LRCLIB).
+**In short:** ISLORA works only on your computer. No ads, no telemetry, no accounts. Music, notifications and clipboard contents are shown in the island and never stored or sent anywhere. Network use: the update check (a small `latest.json` from GitHub every 12 hours, can be turned off) and — only if you turn them on — weather (your city goes to Open-Meteo), song lyrics (the song title goes to LRCLIB) and the calendar (downloaded from the link you pasted). Notes, pinned clipboard items and the file shelf are kept in files on this computer only.
