@@ -1,10 +1,10 @@
 ISLORA — ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ ПОЛЬЗОВАТЕЛЕМ
-© 2026 Олександр Коханчук. Все права защищены.
+© 2026 VizitSpace. Все права защищены.
 
 Устанавливая или используя программу ISLORA (далее — «Программа»), вы соглашаетесь с условиями этого соглашения. Если вы не согласны, не устанавливайте и не используйте Программу.
 
 1. Правообладатель
-Программа, её код, интерфейс, тексты, название «ISLORA» и логотип принадлежат Олександру Коханчуку (далее — «Правообладатель») и охраняются законодательством Украины об авторском праве и международными договорами.
+Программа, её код, интерфейс, тексты, название «ISLORA» и логотип принадлежат VizitSpace (далее — «Правообладатель») и охраняются законодательством Украины об авторском праве и международными договорами.
 
 2. Что разрешено
 Вам предоставляется неисключительное, непередаваемое право устанавливать и использовать Программу на своих устройствах — в личных и рабочих целях — на условиях, на которых вы её получили (например, через Microsoft Store).
@@ -36,12 +36,12 @@ ISLORA — ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ С КОНЕЧНЫМ П�
 ────────────────────────────────────────
 
 ISLORA — ЛІЦЕНЗІЙНА УГОДА З КІНЦЕВИМ КОРИСТУВАЧЕМ
-© 2026 Олександр Коханчук. Усі права захищено.
+© 2026 VizitSpace. Усі права захищено.
 
 Встановлюючи або використовуючи програму ISLORA (далі — «Програма»), ви погоджуєтеся з умовами цієї угоди. Якщо ви не згодні, не встановлюйте й не використовуйте Програму.
 
 1. Правовласник
-Програма, її код, інтерфейс, тексти, назва «ISLORA» та логотип належать Олександру Коханчуку (далі — «Правовласник») і охороняються законодавством України про авторське право та міжнародними договорами.
+Програма, її код, інтерфейс, тексти, назва «ISLORA» та логотип належать VizitSpace (далі — «Правовласник») і охороняються законодавством України про авторське право та міжнародними договорами.
 
 2. Що дозволено
 Вам надається невиключне право, яке не можна передати, встановлювати й використовувати Програму на своїх пристроях — в особистих і робочих цілях — на умовах, на яких ви її отримали (наприклад, через Microsoft Store).
@@ -73,12 +73,12 @@ ISLORA — ЛІЦЕНЗІЙНА УГОДА З КІНЦЕВИМ КОРИСТУВ�
 ────────────────────────────────────────
 
 ISLORA — END USER LICENSE AGREEMENT
-© 2026 Oleksandr Kokhanchuk. All rights reserved.
+© 2026 VizitSpace. All rights reserved.
 
 By installing or using ISLORA (the "Software") you agree to this agreement. If you do not agree, do not install or use the Software.
 
 1. Owner
-The Software, its code, interface, dictionaries, texts, the name "ISLORA" and the logo belong to Oleksandr Kokhanchuk (the "Owner") and are protected by the copyright law of Ukraine and international treaties.
+The Software, its code, interface, dictionaries, texts, the name "ISLORA" and the logo belong to VizitSpace (the "Owner") and are protected by the copyright law of Ukraine and international treaties.
 
 2. What you may do
 You get a non-exclusive, non-transferable right to install and use the Software on your own devices, for personal and work purposes, on the terms under which you obtained it (for example, through the Microsoft Store).

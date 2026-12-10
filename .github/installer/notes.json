@@ -1,5 +1,92 @@
 [
  {
+  "v": "1.7.0",
+  "ru": [
+   "Флешки и диски USB: остров показывает подключение и безопасно извлекает в один клик.",
+   "Корзина: сколько в ней лежит, очистка из острова и предупреждение, когда она слишком большая.",
+   "Прогресс копирования файлов в острове.",
+   "Язык клавиатуры: короткая подсказка при смене и значок в спокойном острове (по желанию).",
+   "Будильники, таймер выключения и сна, «Погасить экран», ночной свет, мобильная точка доступа и яркость внешнего монитора.",
+   "Заряд мыши, клавиатуры и наушников; заливка при зарядке; проверка скорости интернета; текст на полке.",
+   "Предупреждение о нагреве видеокарты, рабочие столы Windows и запись/эфир OBS в острове.",
+   "Безопасный звук: пауза, когда отключаются наушники, тише во время звонков, без резкой громкости.",
+   "Остров стал легче: меньше просыпается в покое и меньше нагружает процессор.",
+   "Один установщик для всех компьютеров; обновление прямо в программе сохраняет все настройки."
+  ],
+  "uk": [
+   "Флешки й диски USB: острів показує підключення і безпечно виймає в один клік.",
+   "Кошик: скільки в ньому лежить, очищення з острова й попередження, коли він завеликий.",
+   "Прогрес копіювання файлів в острові.",
+   "Мова клавіатури: коротка підказка під час зміни та значок у спокійному острові (за бажанням).",
+   "Будильники, таймер вимкнення й сну, «Вимкнути екран», нічне світло, мобільна точка доступу та яскравість зовнішнього монітора.",
+   "Заряд миші, клавіатури й навушників; заливка під час заряджання; перевірка швидкості інтернету; текст на полиці.",
+   "Попередження про нагрів відеокарти, робочі столи Windows і запис/ефір OBS в острові.",
+   "Безпечний звук: пауза, коли відключаються навушники, тихіше під час дзвінків, без різкої гучності.",
+   "Острів став легшим: рідше прокидається в спокої й менше навантажує процесор.",
+   "Один інсталятор для всіх комп'ютерів; оновлення просто в програмі зберігає всі налаштування."
+  ],
+  "en": [
+   "USB drives: the island shows them when plugged in and ejects them safely in one click.",
+   "Recycle Bin: how much is in it, empty it from the island, and a warning when it gets too big.",
+   "File copy progress in the island.",
+   "Keyboard language: a short hint when it changes and a badge in the resting island (optional).",
+   "Alarms, a shutdown and sleep timer, Screen off, Night light, Mobile hotspot and external monitor brightness.",
+   "Mouse, keyboard and headphone batteries; a fill while charging; an internet speed test; text on the shelf.",
+   "Graphics card heat warning, Windows virtual desktops, and OBS recording/streaming in the island.",
+   "Safer sound: pause when headphones are unplugged, quieter during calls, no sudden loud volume.",
+   "A lighter island: it wakes less at rest and uses less processor time.",
+   "One installer for every PC; updating inside the app keeps all your settings."
+  ],
+  "es": [
+   "Unidades USB: la isla las muestra al conectarlas y las expulsa con seguridad en un clic.",
+   "Papelera: cuánto contiene, vaciarla desde la isla y un aviso cuando crece demasiado.",
+   "Progreso de la copia de archivos en la isla.",
+   "Idioma del teclado: un aviso breve al cambiarlo y una insignia en la isla en reposo (opcional).",
+   "Alarmas, temporizador de apagado y suspensión, Apagar pantalla, Luz nocturna, Zona con cobertura inalámbrica y brillo del monitor externo.",
+   "Batería del ratón, teclado y auriculares; relleno al cargar; test de velocidad de internet; texto en la estantería.",
+   "Aviso de temperatura de la tarjeta gráfica, escritorios virtuales de Windows y grabación/emisión de OBS en la isla.",
+   "Sonido seguro: pausa al desconectar los auriculares, más bajo durante las llamadas, sin volumen repentino.",
+   "Una isla más ligera: se despierta menos en reposo y usa menos procesador.",
+   "Un solo instalador para todos los PC; la actualización dentro de la app conserva tus ajustes."
+  ],
+  "de": [
+   "USB-Laufwerke: Die Insel zeigt sie beim Anschließen und wirft sie mit einem Klick sicher aus.",
+   "Papierkorb: wie viel darin liegt, Leeren aus der Insel und eine Warnung, wenn er zu groß wird.",
+   "Fortschritt beim Kopieren von Dateien in der Insel.",
+   "Tastatursprache: ein kurzer Hinweis beim Wechsel und ein Kürzel in der ruhenden Insel (optional).",
+   "Wecker, Timer zum Herunterfahren und Ruhezustand, Bildschirm aus, Nachtmodus, Mobiler Hotspot und Helligkeit des externen Monitors.",
+   "Akkus von Maus, Tastatur und Kopfhörern; Füllung beim Laden; Internet-Geschwindigkeitstest; Text im Regal.",
+   "Warnung bei heißer Grafikkarte, virtuelle Desktops von Windows und OBS-Aufnahme/-Stream in der Insel.",
+   "Sicherer Ton: Pause beim Abziehen der Kopfhörer, leiser bei Anrufen, keine plötzliche Lautstärke.",
+   "Eine leichtere Insel: Sie wacht in Ruhe seltener auf und braucht weniger Prozessorzeit.",
+   "Ein Installer für jeden PC; das Update in der App behält alle Einstellungen."
+  ],
+  "pt": [
+   "Unidades USB: a ilha mostra-as ao ligar e ejeta-as com segurança num clique.",
+   "Lixeira: quanto contém, esvaziar pela ilha e um aviso quando fica grande demais.",
+   "Progresso da cópia de arquivos na ilha.",
+   "Idioma do teclado: um aviso curto ao mudar e um selo na ilha em repouso (opcional).",
+   "Alarmes, temporizador de desligar e suspender, Apagar tela, Luz noturna, Hotspot móvel e brilho do monitor externo.",
+   "Bateria do mouse, teclado e fones; preenchimento ao carregar; teste de velocidade da internet; texto na prateleira.",
+   "Aviso de aquecimento da placa de vídeo, áreas de trabalho virtuais do Windows e gravação/transmissão do OBS na ilha.",
+   "Som seguro: pausa ao desligar os fones, mais baixo nas chamadas, sem volume repentino.",
+   "Uma ilha mais leve: acorda menos em repouso e usa menos processador.",
+   "Um único instalador para todos os PCs; a atualização dentro do app mantém todas as configurações."
+  ],
+  "zh": [
+   "U 盘：插入时灵动岛会显示，一键安全弹出。",
+   "回收站：显示占用大小，可在岛内清空，过大时提醒。",
+   "岛内显示文件复制进度。",
+   "键盘语言：切换时短暂提示，静止的岛上显示标记（可选）。",
+   "闹钟、关机和睡眠定时、关闭屏幕、夜间模式、移动热点和外接显示器亮度。",
+   "鼠标、键盘和耳机电量；充电动画；网速测试；搁架上的文字。",
+   "显卡过热提醒、Windows 虚拟桌面，以及岛内的 OBS 录制/直播。",
+   "更安全的声音：拔下耳机时暂停，通话时降低音量，不会突然很响。",
+   "更轻的岛：空闲时唤醒更少，占用更少处理器。",
+   "一个安装程序适用所有电脑；在程序内更新会保留全部设置。"
+  ]
+ },
+ {
   "v": "1.6.0",
   "ru": [
    "Звонки в острове: Zoom, Teams, Discord, Telegram, WhatsApp и звонки в браузере (Meet, Телемост…) — с таймером, встречей из календаря и кнопкой микрофона.",
