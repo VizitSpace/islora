@@ -1,10 +1,10 @@
 name: Build installer
 
 # Из .github/installer/ISLORA_<версия>_binaries.zip собирает:
-#   downloads/ISLORA_Setup_<версия>.exe  — установщик
-#   downloads/ISLORA_<версия>_x64.zip / _x86.zip / _arm64.zip — переносные версии
-#   downloads/latest.json, SHA256SUMS.txt — по ним ISLORA узнаёт об обновлениях
-# и прикрепляет файлы к релизу v<версия>, если он уже создан.
+#   downloads/ISLORA_Setup_<версия>.exe — один установщик: сам ставит x64, x86 или ARM64
+#   downloads/latest.json — по нему ISLORA узнаёт об обновлении и скачивает установщик сама
+# Проверяет: чистую установку и обновление поверх прошлой версии (настройки остаются).
+# К релизу v<версия> прикрепляет только установщик.
 on:
   workflow_dispatch:
   push:
@@ -64,24 +64,58 @@ jobs:
           "ISLORA $ver installed and running"
           Stop-Process -Name ISLORA -Force
 
-      - name: Portable archive, checksums, latest.json
+      - name: Update over the previous version keeps the settings
+        shell: pwsh
+        run: |
+          $ver = (Get-Content .github/installer/VERSION).Trim()
+          $new = "build/Output/ISLORA_Setup_$ver.exe"
+          $exe = "$env:LOCALAPPDATA\Programs\ISLORA\ISLORA.exe"
+          $cfgDir = "$env:APPDATA\ISLORA"
+          # start from the version that is published now (if there is one), as a user would
+          $old = Get-ChildItem downloads -Filter 'ISLORA_Setup_*.exe' -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne "ISLORA_Setup_$ver.exe" } | Select-Object -First 1
+          if ($old) {
+            Get-Process ISLORA -ErrorAction SilentlyContinue | Stop-Process -Force
+            $p = Start-Process $old.FullName -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -PassThru
+            if (!$p.WaitForExit(180000) -or $p.ExitCode -ne 0) { throw "the previous setup failed" }
+            "previous version installed: $($old.Name)"
+          }
+          Start-Sleep 4
+          Get-Process ISLORA -ErrorAction SilentlyContinue | Stop-Process -Force
+          Start-Sleep 1
+          # the user's own settings and notes
+          New-Item -ItemType Directory -Force $cfgDir | Out-Null
+          $cfgFile = "$cfgDir\config.json"
+          $cfg = @{}
+          if (Test-Path $cfgFile) { $cfg = Get-Content $cfgFile -Raw | ConvertFrom-Json -AsHashtable }
+          $cfg.size = 120; $cfg.accent = '#FF3399'; $cfg.city = 'Киев'; $cfg.updateCheck = $false
+          [IO.File]::WriteAllText($cfgFile, ($cfg | ConvertTo-Json -Depth 8), [Text.UTF8Encoding]::new($false))
+          Set-Content "$cfgDir\notes.json" '[{"text":"моя заметка","done":false}]' -Encoding utf8
+          Start-Process $exe
+          Start-Sleep 5
+          if (!(Get-Process ISLORA -ErrorAction SilentlyContinue)) { throw "ISLORA did not start before the update" }
+          # exactly what the button "Update" in ISLORA runs, with ISLORA still open
+          $p = Start-Process $new -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART','/SP-' -PassThru
+          if (!$p.WaitForExit(180000)) { throw "the update did not finish" }
+          if ($p.ExitCode -ne 0) { throw "update exit code $($p.ExitCode)" }
+          Start-Sleep 6
+          if ((Get-FileHash $exe).Hash -ne (Get-FileHash build/x64/ISLORA.exe).Hash) { throw "the new program was not put in place" }
+          if (!(Get-Process ISLORA -ErrorAction SilentlyContinue)) { throw "ISLORA did not start again after the update" }
+          $after = Get-Content $cfgFile -Raw | ConvertFrom-Json
+          if ($after.size -ne 120 -or $after.accent -ne '#FF3399' -or $after.city -ne 'Киев') { throw "the settings were lost: $($after | ConvertTo-Json -Compress)" }
+          if (!(Select-String -Path "$cfgDir\notes.json" -Pattern 'моя заметка' -Quiet)) { throw "the notes were lost" }
+          $apps = Get-ChildItem 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall' | Where-Object { $_.PSChildName -like '*6C2E9A41-3F7B-4D8E-A1C5-9B0E2F7D4A63*' }
+          if (@($apps).Count -ne 1) { throw "the update made a second copy in the list of programs" }
+          $disp = (Get-ItemProperty @($apps)[0].PSPath).DisplayVersion
+          if ($disp -ne $ver) { throw "the list of programs says $disp, not $ver" }
+          "updated to $ver over the previous version; settings, notes and the running island kept"
+          Stop-Process -Name ISLORA -Force
+
+      - name: latest.json (ISLORA reads it to update itself)
         shell: pwsh
         run: |
           $ver = (Get-Content .github/installer/VERSION).Trim()
           New-Item -ItemType Directory out | Out-Null
           Copy-Item "build/Output/ISLORA_Setup_$ver.exe" out/
-          foreach ($a in 'x64','x86','arm64') {
-            $d = "pack_$a/ISLORA"
-            New-Item -ItemType Directory $d -Force | Out-Null
-            Copy-Item "build/$a/ISLORA.exe" $d
-            foreach ($f in 'EULA.txt','THIRD_PARTY_NOTICES.txt','PRIVACY.md') { Copy-Item "build/$f" $d }
-            Compress-Archive -Path "pack_$a/ISLORA" -DestinationPath "out/ISLORA_${ver}_$a.zip" -CompressionLevel Optimal
-          }
-          $lines = @()
-          foreach ($f in Get-ChildItem out -File | Sort-Object Name) {
-            $lines += ((Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLower() + "  " + $f.Name)
-          }
-          [IO.File]::WriteAllText("$PWD/out/SHA256SUMS.txt", (($lines -join "`n") + "`n"))
           $h = (Get-FileHash "out/ISLORA_Setup_$ver.exe" -Algorithm SHA256).Hash.ToLower()
           $info = [ordered]@{
             version   = $ver
@@ -92,7 +126,7 @@ jobs:
             $info.notes = @(Get-Content .github/installer/notes.json -Raw -Encoding utf8 | ConvertFrom-Json)
           }
           [IO.File]::WriteAllText("$PWD/out/latest.json", ($info | ConvertTo-Json -Depth 6 -Compress) + "`n", [Text.UTF8Encoding]::new($false))
-          ($lines -join "`n") | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
+          "ISLORA_Setup_$ver.exe  sha256 $h" | Tee-Object -FilePath $env:GITHUB_STEP_SUMMARY -Append
 
       - uses: actions/upload-artifact@v6
         with:
@@ -100,11 +134,11 @@ jobs:
           path: out/*
 
       - name: Publish to downloads/
-        if: github.event_name != 'release'
+        if: github.event_name != 'release' && github.ref == 'refs/heads/main'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force downloads | Out-Null
-          Get-ChildItem downloads -File | Where-Object { $_.Name -match '^ISLORA_' } | Remove-Item
+          Get-ChildItem downloads -File | Where-Object { $_.Name -match '^ISLORA_' -or $_.Name -eq 'SHA256SUMS.txt' } | Remove-Item
           Copy-Item out/* downloads/
           git config user.name "ISLORA"
           git config user.email "noreply@users.noreply.github.com"
@@ -123,4 +157,5 @@ jobs:
           $ver = (Get-Content .github/installer/VERSION).Trim()
           gh release view "v$ver" --repo ${{ github.repository }} *> $null
           if ($LASTEXITCODE -ne 0) { "Релиза v$ver ещё нет — файлы лежат в downloads/."; exit 0 }
-          gh release upload "v$ver" (Get-ChildItem out -File | ForEach-Object { $_.FullName }) --clobber --repo ${{ github.repository }}
+          # one file in the release: the setup (it puts the right version for the computer)
+          gh release upload "v$ver" "out/ISLORA_Setup_$ver.exe" --clobber --repo ${{ github.repository }}

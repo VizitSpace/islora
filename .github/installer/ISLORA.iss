@@ -2,7 +2,7 @@
 
 #define MyAppName "ISLORA"
 #define MyAppVersion "@VERSION@"
-#define MyAppPublisher "Олександр Коханчук"
+#define MyAppPublisher "VizitSpace"
 #define MyAppURL "https://github.com/VizitSpace/islora"
 #define MyAppExe "ISLORA.exe"
 
@@ -16,7 +16,7 @@ AppPublisher={#MyAppPublisher}
 AppPublisherURL={#MyAppURL}
 AppSupportURL={#MyAppURL}/issues
 AppUpdatesURL={#MyAppURL}/releases
-AppCopyright=© 2026 Олександр Коханчук
+AppCopyright=© 2026 VizitSpace
 VersionInfoVersion={#MyAppVersion}
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription=ISLORA Setup
