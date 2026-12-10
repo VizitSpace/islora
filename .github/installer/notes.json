@@ -1,5 +1,71 @@
 [
  {
+  "v": "1.6.0",
+  "ru": [
+   "Звонки в острове: Zoom, Teams, Discord, Telegram, WhatsApp и звонки в браузере (Meet, Телемост…) — с таймером, встречей из календаря и кнопкой микрофона.",
+   "Нагрузка: клик по строке «CPU · RAM» показывает, какие программы грузят компьютер; крестик закрывает программу (сначала вежливо, затем «Завершить»).",
+   "Предупреждения: процессор долго загружен, мало памяти, нагрузка пока вас не было, заряд до 80% (по желанию).",
+   "Загрузка видеокарты в строке нагрузки.",
+   "Мини-графики процессора, видеокарты и сети за минуту (по желанию).",
+   "«Кто занимает файл?» в меню файла на полке — и закрыть мешающую программу.",
+   "Кнопка диктовки: голосовой ввод Windows (Win+H) в один клик."
+  ],
+  "uk": [
+   "Дзвінки в острові: Zoom, Teams, Discord, Telegram, WhatsApp і дзвінки в браузері (Meet, Телеміст…) — з таймером, зустріччю з календаря й кнопкою мікрофона.",
+   "Навантаження: клік по рядку «CPU · RAM» показує, які програми навантажують комп’ютер; хрестик закриває програму (спочатку чемно, потім «Завершити»).",
+   "Попередження: процесор довго завантажений, мало пам’яті, навантаження поки вас не було, заряд до 80% (за бажанням).",
+   "Завантаження відеокарти в рядку навантаження.",
+   "Міні-графіки процесора, відеокарти й мережі за хвилину (за бажанням).",
+   "«Хто займає файл?» у меню файлу на полиці — і закрити програму, що заважає.",
+   "Кнопка диктування: голосове введення Windows (Win+H) в один клік."
+  ],
+  "en": [
+   "Calls in the island: Zoom, Teams, Discord, Telegram, WhatsApp and calls in a browser (Meet…), with a timer, the meeting from the calendar and a microphone button.",
+   "Load: click the CPU · RAM line to see what loads the computer; the cross closes a program (politely first, then End).",
+   "Warnings: the processor busy for long, low memory, a load while you were away, a charge limit (optional).",
+   "The load of the graphics card in the load line.",
+   "Small graphs of the processor, the graphics card and the network over a minute (optional).",
+   "Who holds this file? in the menu of a file on the shelf, and close the program in the way.",
+   "A dictation button: the voice typing of Windows (Win+H) in one click."
+  ],
+  "es": [
+   "Llamadas en la isla: Zoom, Teams, Discord, Telegram, WhatsApp y llamadas en el navegador (Meet…), con temporizador, la reunión del calendario y un botón de micrófono.",
+   "Carga: pulsa la línea CPU · RAM para ver qué carga el equipo; la cruz cierra un programa (primero con amabilidad, luego Finalizar).",
+   "Avisos: procesador ocupado mucho tiempo, poca memoria, carga mientras no estabas, límite de carga (opcional).",
+   "La carga de la tarjeta gráfica en la línea de carga.",
+   "Minigráficos del procesador, la tarjeta gráfica y la red del último minuto (opcional).",
+   "¿Quién usa este archivo? en el menú de un archivo de la bandeja, y cierra el programa que molesta.",
+   "Botón de dictado: el dictado de Windows (Win+H) con un clic."
+  ],
+  "de": [
+   "Anrufe in der Insel: Zoom, Teams, Discord, Telegram, WhatsApp und Anrufe im Browser (Meet…) mit Timer, Termin aus dem Kalender und Mikrofon-Taste.",
+   "Auslastung: Klick auf die Zeile CPU · RAM zeigt, was den Computer auslastet; das Kreuz schließt ein Programm (erst höflich, dann Beenden).",
+   "Warnungen: Prozessor lange ausgelastet, wenig Speicher, Last während du weg warst, Ladegrenze (optional).",
+   "Die Auslastung der Grafikkarte in der Auslastungszeile.",
+   "Mini-Diagramme von Prozessor, Grafikkarte und Netzwerk über eine Minute (optional).",
+   "„Wer belegt die Datei?“ im Menü einer Datei der Ablage – und das störende Programm schließen.",
+   "Diktier-Taste: die Spracheingabe von Windows (Win+H) mit einem Klick."
+  ],
+  "pt": [
+   "Chamadas na ilha: Zoom, Teams, Discord, Telegram, WhatsApp e chamadas no navegador (Meet…), com cronômetro, a reunião do calendário e um botão de microfone.",
+   "Carga: clique na linha CPU · RAM para ver o que carrega o computador; o X fecha um programa (primeiro com educação, depois Encerrar).",
+   "Avisos: processador ocupado por muito tempo, pouca memória, carga enquanto você estava fora, limite de carga (opcional).",
+   "A carga da placa de vídeo na linha de carga.",
+   "Minigráficos do processador, da placa de vídeo e da rede no último minuto (opcional).",
+   "Quem está usando o arquivo? no menu de um arquivo da prateleira, e feche o programa que atrapalha.",
+   "Botão de ditado: a digitação por voz do Windows (Win+H) em um clique."
+  ],
+  "zh": [
+   "灵动岛中的通话：Zoom、Teams、Discord、Telegram、WhatsApp 以及浏览器中的通话（Meet 等），带计时、日历中的会议和麦克风按钮。",
+   "负载：点按「CPU · RAM」行可查看占用电脑的程序；叉号可关闭程序（先礼貌请求，再「结束」）。",
+   "提醒：处理器长时间高负载、内存不足、离开期间的负载、充电上限（可选）。",
+   "负载行中显示显卡占用。",
+   "处理器、显卡和网络最近一分钟的迷你图表（可选）。",
+   "在托盘文件的菜单中「谁占用了此文件？」，并可关闭占用的程序。",
+   "语音输入按钮：一键启动 Windows 语音输入（Win+H）。"
+  ]
+ },
+ {
   "v": "1.5.0",
   "ru": [
    "Список уведомлений: колокольчик в острове показывает ожидающие уведомления по программам; крестик убирает одно, программу или всё сразу — и из центра Windows.",
