@@ -26,7 +26,13 @@
 - **Яркость мониторов** — по кабелю (DDC/CI) читается и меняется только яркость.
 - **Ночной свет и тема** — ISLORA переключает их в настройках Windows, когда вы нажимаете кнопку (тема по солнцу — по координатам города из погоды, они уже есть на компьютере).
 
-Ничего из этого не записывается на диск и не отправляется в интернет.
+- **Голосовой помощник** (выключен, пока вы его не включите) — слушает микрофон только после горячей клавиши, кнопки или слова-активатора; речь распознаётся на вашем компьютере, звук никуда не отправляется и не сохраняется. Образцы вашего слова-активатора хранятся только на этом компьютере.
+- **Коды в сообщениях и звонки** — в тексте уведомления ищется код подтверждения; звонок через «Связь с телефоном» показывается с именем звонящего. Чтобы ответить на сообщение или звонок из острова, ISLORA через специальные возможности Windows (UI Automation) находит само уведомление Windows, вписывает ваш ответ и нажимает его кнопку — только когда вы это сделали.
+- **Приёмники мышей и гарнитур** (Logitech, Razer) — ISLORA спрашивает у устройства только заряд и название.
+- **Запись экрана** (только когда вы её начали) — картинка выбранной части экрана, звук компьютера и, если вы включили, микрофон записываются в файл MP4 в папке «Видео\ISLORA». Никуда не отправляется.
+- **QR-код с экрана** (только когда вы нажали «QR с экрана») — снимок экрана сразу разбирается в памяти и не сохраняется.
+
+Ничего из этого (кроме записи экрана, которую вы сами начали) не записывается на диск и не отправляется в интернет.
 
 ## Что ISLORA отправляет в интернет
 - **Проверка обновлений:** раз в 12 часов программа скачивает небольшой файл `latest.json` с GitHub (VizitSpace/islora), а установщик — только когда вы нажали «Обновить». Проверку можно выключить («Поведение → Обновления»).
@@ -37,6 +43,9 @@
 - **Тест скорости** (только когда вы его запускаете): программа скачивает и отправляет пустые данные на сервер speed.cloudflare.com, чтобы измерить скорость. Ничего вашего не передаётся.
 - **OBS Studio** (только если включено): связь с сервером WebSocket программы OBS на этом же компьютере (127.0.0.1). Пароль хранится в настройках ISLORA.
 - **Быстрый поиск:** строка «искать в интернете» открывает ваш браузер с поиском Google — только когда вы сами на неё нажали.
+- **Голосовой помощник:** только когда вы нажали «Скачать», программа скачивает движок распознавания, модель выбранного языка и голос ответов с GitHub (VizitSpace/islora, релиз voice-1).
+- **Устройства рядом** (только если включены): ISLORA сообщает о себе в вашей локальной сети (имя компьютера, номер порта и открытый ключ) и принимает соединения только от компьютеров, которые вы сами связали кодом. Файлы и буфер обмена идут напрямую между компьютерами, зашифрованными, и не уходят в интернет. Пароли и коды из буфера не передаются.
+- **Отчёт об ошибке и пожелание:** открывается страница GitHub с подготовленным текстом; отчёт (без паролей, ссылок с ключами и имени вашей папки) копируется в буфер, и вы сами решаете, вставлять ли его.
 - **Микрофон и камера:** ISLORA только читает из Windows, какая программа ими пользуется, и ничего не слушает и не снимает.
 
 ## Что хранится на компьютере
@@ -48,10 +57,14 @@
 - `%APPDATA%\ISLORA\lyrics` (только если включено хранение текстов) — найденные тексты песен, до 25 МБ, старые удаляются сами.
 - `%APPDATA%\ISLORA\shelf files` — текст и ссылки, которые вы бросили на полку, и картинки, которые вы отправили на полку из истории буфера.
 - `%APPDATA%\ISLORA\islora.log` — короткий журнал работы (без музыки, уведомлений и буфера обмена).
+- `%APPDATA%\ISLORA\codes.dat` (только если вы добавили коды 2FA) — ключи кодов, зашифрованные Windows только для вашей учётной записи (DPAPI).
+- `%APPDATA%\ISLORA\nearby.key` (только если включены «Устройства рядом») — ключ этого компьютера, тоже зашифрованный Windows; список связанных компьютеров — в настройках.
+- `%APPDATA%\ISLORA\lyrics\shift.json` — на сколько вы сдвинули текст отдельных песен.
+- `%LOCALAPPDATA%\ISLORA\voice` (только если вы скачали голосовой помощник) — движок, модель языка и голос ответов.
 - `%LOCALAPPDATA%\ISLORA\WebView2` — служебная папка окна настроек.
 
 При удалении программы установщик предложит удалить и эти файлы.
 
 ---
 
-**In short:** ISLORA works only on your computer. No ads, no telemetry, no accounts. Music, notifications and clipboard contents are shown in the island and never stored or sent anywhere. Network use: the update check (a small `latest.json` from GitHub every 12 hours, can be turned off) and — only if you turn them on — weather (your city goes to Open-Meteo), song lyrics (the song title goes to LRCLIB) and the calendar (downloaded from the link you pasted). Notes, pinned clipboard items and the file shelf are kept in files on this computer only.
+**In short:** ISLORA works only on your computer. No ads, no telemetry, no accounts. Music, notifications and clipboard contents are shown in the island and never stored or sent anywhere. Network use: the update check (a small `latest.json` from GitHub every 12 hours, can be turned off) and — only if you turn them on — weather (your city goes to Open-Meteo), song lyrics (the song title goes to LRCLIB) and the calendar (downloaded from the link you pasted). Notes, pinned clipboard items and the file shelf are kept in files on this computer only. The voice assistant (off until you turn it on) recognizes speech on this computer only. Two-factor keys are encrypted by Windows for your account. "Nearby" (off by default) talks only inside your local network and only with computers you paired by a code, encrypted. Screen recordings are saved only where you see them (Videos\ISLORA).

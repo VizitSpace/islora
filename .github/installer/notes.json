@@ -1,5 +1,92 @@
 [
  {
+  "v": "1.8.0",
+  "ru": [
+   "Голосовой помощник: говорите с островом без интернета, голосом Нади. Включается в настройках, язык скачивается по желанию.",
+   "Погода под островом: капли, снег и молнии, когда за окном дождь, снег или гроза. Край острова дышит в такт музыке.",
+   "Режим нагрузки: экономно, сбалансировано или максимум плавности.",
+   "Запись экрана: весь экран или область в MP4, со звуком компьютера и микрофоном; сам остров в запись не попадает.",
+   "Коды 2FA, как в Google Authenticator: добавление по QR с экрана или из файла, перенос всех аккаунтов из Google Authenticator. Ключи зашифрованы только для вас.",
+   "Уведомления: код из сообщения копируется кнопкой (из SMS через «Связь с телефоном» — сразу), звонки на телефон с «Ответить» и «Отклонить», ответ прямо из острова, смахивание вверх с тишиной.",
+   "Устройства рядом: файлы и общий буфер обмена между компьютерами с ISLORA в одной сети, с шифрованием и подтверждением кодом.",
+   "Перетащите файл на остров: на полку, в закладки или на другой компьютер. Заряд мышей и гарнитур Logitech и Razer на своих приёмниках.",
+   "Приветствие дня и «С возвращением», сдвиг текста песни для каждой песни, задержка у края, режим «сквозь остров», остров не попадает на скриншоты (по желанию).",
+   "Отчёт об ошибке с журналом одной кнопкой (без личного), пожелание автору и знакомство с программой после установки."
+  ],
+  "uk": [
+   "Голосовий помічник: говоріть з островом без інтернету, голосом Наді. Вмикається в налаштуваннях, мова завантажується за бажанням.",
+   "Погода під островом: краплі, сніг і блискавки, коли надворі дощ, сніг чи гроза. Край острова дихає в такт музиці.",
+   "Режим навантаження: економно, збалансовано або максимум плавності.",
+   "Запис екрана: весь екран або область у MP4, зі звуком комп'ютера та мікрофоном; сам острів у запис не потрапляє.",
+   "Коди 2FA, як у Google Authenticator: додавання за QR з екрана чи з файлу, перенесення всіх акаунтів з Google Authenticator. Ключі зашифровані лише для вас.",
+   "Сповіщення: код із повідомлення копіюється кнопкою (з SMS через «Зв'язок зі смартфоном» — одразу), дзвінки на телефон з «Відповісти» та «Відхилити», відповідь просто з острова, змахування вгору з тишею.",
+   "Пристрої поруч: файли та спільний буфер обміну між комп'ютерами з ISLORA в одній мережі, із шифруванням і підтвердженням кодом.",
+   "Перетягніть файл на острів: на полицю, у закладки або на інший комп'ютер. Заряд мишей і гарнітур Logitech і Razer на своїх приймачах.",
+   "Привітання дня і «З поверненням», зсув тексту пісні для кожної пісні, затримка біля краю, режим «крізь острів», острів не потрапляє на скриншоти (за бажанням).",
+   "Звіт про помилку з журналом однією кнопкою (без особистого), побажання автору і знайомство з програмою після встановлення."
+  ],
+  "en": [
+   "Voice assistant: talk to the island with no internet, in Nadya's voice. Turned on in the settings; the language is downloaded when wanted.",
+   "Weather under the island: drops, snow and lightning when it rains, snows or storms outside. The edge of the island breathes with the music.",
+   "Load mode: eco, balanced or the smoothest.",
+   "Screen recording: the whole screen or an area into MP4, with the computer's sound and the microphone; the island stays out of it.",
+   "2FA codes like Google Authenticator: add by a QR code on the screen or in a file, bring all accounts from Google Authenticator. The keys are encrypted for you only.",
+   "Notifications: a code in a message gets a Copy button (from an SMS through Phone Link it is copied at once), phone calls with Answer and Decline, a reply right from the island, a swipe up for quiet.",
+   "Nearby: files and a shared clipboard between computers with ISLORA in one network, encrypted and confirmed by a code.",
+   "Drag a file onto the island: to the shelf, the bookmarks or another computer. The battery of Logitech and Razer mice and headsets on their own receivers.",
+   "The hello of the day and \"welcome back\", lyrics shift per song, a delay at the edge, \"through the island\" mode, the island out of screenshots (if wished).",
+   "A bug report with the log in one click (nothing private), a wish for the author and a short welcome after the installation."
+  ],
+  "es": [
+   "Asistente de voz: hable con la isla sin internet, con la voz de Nadya. Se activa en los ajustes; el idioma se descarga si se desea.",
+   "El tiempo bajo la isla: gotas, nieve y relámpagos cuando llueve, nieva o hay tormenta. El borde de la isla respira con la música.",
+   "Modo de carga: ahorro, equilibrado o lo más fluido.",
+   "Grabación de pantalla: toda la pantalla o un área en MP4, con el sonido del equipo y el micrófono; la isla no sale.",
+   "Códigos 2FA como Google Authenticator: añadir por QR en pantalla o en un archivo, traer todas las cuentas de Google Authenticator. Las claves se cifran solo para usted.",
+   "Notificaciones: un código en un mensaje tiene botón Copiar (el de un SMS por Vínculo móvil se copia al instante), llamadas con Responder y Rechazar, respuesta desde la isla, deslizar arriba para silencio.",
+   "Dispositivos cercanos: archivos y portapapeles compartido entre equipos con ISLORA en una red, cifrado y confirmado con un código.",
+   "Arrastre un archivo a la isla: a la estantería, a marcadores o a otro equipo. Batería de ratones y auriculares Logitech y Razer con su receptor.",
+   "Saludo del día y «bienvenido de nuevo», desfase de letra por canción, retraso en el borde, modo «a través de la isla», la isla fuera de las capturas (si se desea).",
+   "Informe de error con el registro en un clic (nada privado), un deseo para el autor y una bienvenida tras la instalación."
+  ],
+  "de": [
+   "Sprachassistent: sprechen Sie offline mit der Insel, mit Nadyas Stimme. Wird in den Einstellungen eingeschaltet; die Sprache lädt man bei Bedarf.",
+   "Wetter unter der Insel: Tropfen, Schnee und Blitze bei Regen, Schnee oder Gewitter. Der Rand der Insel atmet mit der Musik.",
+   "Lastmodus: sparsam, ausgewogen oder am flüssigsten.",
+   "Bildschirmaufnahme: ganzer Bildschirm oder Bereich als MP4, mit PC-Ton und Mikrofon; die Insel bleibt draußen.",
+   "2FA-Codes wie Google Authenticator: per QR auf dem Bildschirm oder aus einer Datei hinzufügen, alle Konten aus Google Authenticator übernehmen. Die Schlüssel sind nur für Sie verschlüsselt.",
+   "Mitteilungen: ein Code in einer Nachricht bekommt eine Kopieren-Taste (SMS über Smartphone-Link sofort), Anrufe mit Annehmen und Ablehnen, Antwort direkt aus der Insel, nach oben wischen für Ruhe.",
+   "Geräte in der Nähe: Dateien und gemeinsame Zwischenablage zwischen PCs mit ISLORA im selben Netz, verschlüsselt und per Code bestätigt.",
+   "Datei auf die Insel ziehen: ins Regal, zu den Lesezeichen oder auf einen anderen PC. Akku von Logitech- und Razer-Mäusen und -Headsets mit Empfänger.",
+   "Gruß des Tages und „Willkommen zurück“, Textverschiebung pro Lied, Verzögerung am Rand, Modus „durch die Insel“, Insel nicht auf Screenshots (optional).",
+   "Fehlerbericht mit Protokoll per Klick (nichts Privates), ein Wunsch an den Autor und eine kurze Begrüßung nach der Installation."
+  ],
+  "pt": [
+   "Assistente de voz: fale com a ilha sem internet, com a voz da Nadya. Liga-se nas definições; o idioma é transferido quando quiser.",
+   "Meteorologia sob a ilha: gotas, neve e relâmpagos quando chove, neva ou há trovoada. A borda da ilha respira com a música.",
+   "Modo de carga: poupança, equilibrado ou o mais suave.",
+   "Gravação do ecrã: o ecrã inteiro ou uma área em MP4, com o som do computador e o microfone; a ilha fica de fora.",
+   "Códigos 2FA como o Google Authenticator: adicionar por QR no ecrã ou num ficheiro, trazer todas as contas do Google Authenticator. As chaves são cifradas só para si.",
+   "Notificações: um código numa mensagem tem botão Copiar (o de um SMS pela Ligação ao Telemóvel é copiado logo), chamadas com Atender e Recusar, resposta a partir da ilha, deslizar para cima para silêncio.",
+   "Dispositivos próximos: ficheiros e área de transferência partilhada entre computadores com ISLORA na mesma rede, cifrados e confirmados por um código.",
+   "Arraste um ficheiro para a ilha: para a prateleira, os marcadores ou outro computador. Bateria de ratos e auscultadores Logitech e Razer com o seu recetor.",
+   "Saudação do dia e «bem-vindo de volta», ajuste da letra por música, atraso na borda, modo «através da ilha», a ilha fora das capturas (opcional).",
+   "Relatório de erro com o registo num clique (nada privado), um desejo para o autor e uma breve apresentação após a instalação."
+  ],
+  "zh": [
+   "语音助手：无需联网即可与灵动岛对话，使用 Nadya 的声音。在设置中开启，语言按需下载。",
+   "灵动岛下的天气：下雨、下雪或雷雨时会有雨滴、雪花和闪电。灵动岛边缘随音乐律动。",
+   "性能模式：节能、均衡或最流畅。",
+   "屏幕录制：全屏或区域录制为 MP4，含电脑声音和麦克风；灵动岛不会被录入。",
+   "类似 Google Authenticator 的双重验证码：通过屏幕或文件中的二维码添加，可从 Google Authenticator 导入全部账户。密钥仅为你加密。",
+   "通知：消息中的验证码可一键复制（通过手机连接收到的短信会立即复制），手机来电可接听或拒绝，可直接在灵动岛中回复，上滑静默。",
+   "附近设备：同一网络中装有 ISLORA 的电脑之间传输文件、共享剪贴板，加密并通过代码确认。",
+   "把文件拖到灵动岛：放到架子、加入书签或发送到另一台电脑。显示 Logitech 和 Razer 接收器上鼠标和耳机的电量。",
+   "每日问候和“欢迎回来”、按歌曲调整歌词偏移、边缘延迟、“穿透灵动岛”模式、可选不出现在截图中。",
+   "一键生成带日志的错误报告（不含隐私）、给作者的建议，以及安装后的简短引导。"
+  ]
+ },
+ {
   "v": "1.7.0",
   "ru": [
    "Флешки и диски USB: остров показывает подключение и безопасно извлекает в один клик.",
