@@ -1,0 +1,21 @@
+ISLORA — голос помощника / голос помічника / assistant voice
+
+© VizitSpace. Все права защищены. / Усі права захищено. / All rights reserved.
+
+RU. Голос и записанные фразы голосового помощника ISLORA (файлы nadya-*.pack) принадлежат VizitSpace.
+Их можно использовать только в составе программы ISLORA. Запрещено извлекать, копировать, расшифровывать,
+распространять или использовать их вне ISLORA, в том числе для озвучки, обучения или клонирования голоса и
+создания других голосовых продуктов. Файлы зашифрованы; попытка обойти защиту нарушает лицензию ISLORA (EULA).
+
+UK. Голос і записані фрази голосового помічника ISLORA (файли nadya-*.pack) належать VizitSpace. Їх можна
+використовувати лише у складі програми ISLORA. Заборонено видобувати, копіювати, розшифровувати, поширювати чи
+використовувати їх поза ISLORA, зокрема для озвучення, навчання чи клонування голосу та створення інших голосових
+продуктів. Файли зашифровано; спроба обійти захист порушує ліцензію ISLORA (EULA).
+
+EN. The voice and the recorded phrases of the ISLORA voice assistant (the nadya-*.pack files) belong to VizitSpace.
+They may only be used as part of the ISLORA software. You may not extract, copy, decrypt, distribute or use them
+outside ISLORA, including for voice-overs, training or cloning a voice, or making other voice products. The files
+are encrypted; getting around the protection breaks the ISLORA license (EULA).
+
+The speech models (vosk-model-*.zip) and the Vosk engine are not covered by this notice: they come unchanged
+under the Apache License 2.0 (see LICENSE-vosk.txt in the engine).

@@ -1,0 +1,7 @@
+The voice engine of ISLORA
+
+islora-voice.exe: the helper of the ISLORA voice assistant, (c) VizitSpace.
+libvosk.dll: Vosk API, (c) Alpha Cephei Inc., Apache License 2.0 (LICENSE-vosk.txt).
+libstdc++-6.dll, libgcc_s_seh-1.dll: GCC runtime, GNU GPL v3 with the GCC Runtime Library Exception 3.1.
+libwinpthread-1.dll: MinGW-w64 winpthreads, MIT and ZPL 2.1.
+The libraries are the unchanged build of Vosk 0.3.45 for Windows x64.
