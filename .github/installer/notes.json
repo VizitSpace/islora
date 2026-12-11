@@ -1,5 +1,29 @@
 [
  {
+  "v": "1.8.1",
+  "ru": [
+   "Новые слова и фразы Нади приходят сами, без обновления программы: раз в день остров проверяет голос и тихо докачивает только то, что изменилось."
+  ],
+  "uk": [
+   "Нові слова й фрази Наді приходять самі, без оновлення програми: раз на день острів перевіряє голос і тихо завантажує лише те, що змінилося."
+  ],
+  "en": [
+   "New words and phrases of Nadya arrive on their own, with no program update: once a day the island checks the voice and quietly downloads only what changed."
+  ],
+  "es": [
+   "Las palabras y frases nuevas de Nadya llegan solas, sin actualizar el programa: una vez al día la isla revisa la voz y descarga en silencio solo lo que cambió."
+  ],
+  "de": [
+   "Neue Wörter und Sätze von Nadya kommen von selbst, ohne Programm-Update: Einmal am Tag prüft die Insel die Stimme und lädt still nur das Geänderte."
+  ],
+  "pt": [
+   "Palavras e frases novas da Nadya chegam sozinhas, sem atualizar o programa: uma vez por dia a ilha verifica a voz e baixa em silêncio só o que mudou."
+  ],
+  "zh": [
+   "Nadya 的新词和新语句会自动送达，无需更新程序：岛屿每天检查一次声音，并在后台只下载有变化的部分。"
+  ]
+ },
+ {
   "v": "1.8.0",
   "ru": [
    "Голосовой помощник: говорите с островом без интернета, голосом Нади. Включается в настройках, язык скачивается по желанию.",

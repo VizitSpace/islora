@@ -41,6 +41,7 @@ jobs:
           3af8b0e7e0f835ae9d414ce5df580237a3cfb08d586c9fbbb0f7ff29ad5b14ba vosk-model-small-cn-0.22.zip
           LIST
           cp .github/voice/*.pack .github/voice/LICENSE-voice.txt out/
+          [ -f .github/voice/islora-voice-data.bin ] && cp .github/voice/islora-voice-data.bin out/ || true
           python3 .github/voice/manifest.py out "https://github.com/${GITHUB_REPOSITORY}/releases/download/voice-2" > out/voice.json
           cat out/voice.json
           ls -la out

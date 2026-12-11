@@ -26,4 +26,7 @@ for lang, name in MODELS.items():
     files.append(entry(name, id="model-" + lang, kind="model", lang=lang, unzip=True, strip=True, dir="models/" + lang,
                        license="Apache-2.0"))
     files.append(entry("nadya-%s.pack" % lang, id="voice-" + lang, kind="voice", lang=lang, dir="packs"))
+# the phrases and commands of the assistant (sealed): new words without a new version of the program
+if os.path.exists(os.path.join(d, "islora-voice-data.bin")):
+    files.append(entry("islora-voice-data.bin", id="data", kind="data", dir="data"))
 print(json.dumps({"version": 1, "files": files}, ensure_ascii=False, indent=1))
