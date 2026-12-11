@@ -21,7 +21,7 @@ permissions:
 jobs:
   build:
     # releases of the app only (v1.2.3), not the voice files (voice-1)
-    if: github.event_name != 'release' || startsWith(github.event.release.tag_name, 'v')
+    if: github.event_name != 'release' || (startsWith(github.event.release.tag_name, 'v') && !startsWith(github.event.release.tag_name, 'voice'))
     runs-on: windows-latest
     timeout-minutes: 20
     steps:
