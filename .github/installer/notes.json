@@ -1,5 +1,50 @@
 [
  {
+  "v": "1.8.3",
+  "ru": [
+   "Телефон голосом: «Ислора, открой телефон», «закрой телефон»; когда телефон хочет прислать файлы, ответьте «да» или «нет» — Надя сама скажет, что пришло.",
+   "Голосом включаются и выключаются плитки действий и встряхивание мыши, а Надя говорит, чем закончилось действие с файлами.",
+   "«Открой настройки телефона» ведёт на страницу Windows, а «…телефона без приложения» — в «Инструменты» острова.",
+   "Справка о телефоне без приложения, плитках и встряхивании; новые фразы Нади приходят сами."
+  ],
+  "uk": [
+   "Телефон голосом: «Ислора, відкрий телефон», «закрий телефон»; коли телефон хоче надіслати файли, відповідайте «так» або «ні» — Надя сама скаже, що прийшло.",
+   "Голосом вмикаються й вимикаються плитки дій і струшування миші, а Надя каже, чим закінчилася дія з файлами.",
+   "«Відкрий налаштування телефону» веде на сторінку Windows, а «…телефону без застосунку» — в «Інструменти» острова.",
+   "Довідка про телефон без застосунку, плитки й струшування; нові фрази Наді приходять самі."
+  ],
+  "en": [
+   "The phone by voice: \"Islora, open the phone\", \"close the phone\"; when the phone wants to send files, say yes or no, and Nadya tells you what arrived.",
+   "Action tiles and the mouse shake turn on and off by voice, and Nadya says how a file action went.",
+   "\"Open phone settings\" opens the Windows page, \"phone without an app settings\" opens Tools of the island.",
+   "Help on the phone without an app, the tiles and the shake; new phrases of Nadya arrive on their own."
+  ],
+  "es": [
+   "El teléfono por voz: «Islora, abre el teléfono», «cierra el teléfono»; cuando el teléfono quiera enviar archivos, di sí o no y Nadya te dirá qué ha llegado.",
+   "Los mosaicos de acciones y el agitar del ratón se activan y desactivan por voz, y Nadya dice cómo terminó la acción con los archivos.",
+   "«Abre los ajustes del teléfono» lleva a la página de Windows; «…del teléfono sin app», a Herramientas de la isla.",
+   "Ayuda sobre el teléfono sin app, los mosaicos y el agitar; las frases nuevas de Nadya llegan solas."
+  ],
+  "de": [
+   "Das Handy per Stimme: „Islora, öffne das Handy“, „schließe das Handy“; will das Handy Dateien senden, sag ja oder nein, und Nadya sagt, was angekommen ist.",
+   "Aktionskacheln und Mausschütteln lassen sich per Stimme ein- und ausschalten, und Nadya sagt, wie die Dateiaktion ausging.",
+   "„Öffne die Handy-Einstellungen“ öffnet die Windows-Seite, „…Handy ohne App“ die Werkzeuge der Insel.",
+   "Hilfe zu Handy ohne App, Kacheln und Schütteln; neue Sätze von Nadya kommen von selbst."
+  ],
+  "pt": [
+   "O telemóvel por voz: «Islora, abre o telemóvel», «fecha o telemóvel»; quando o telemóvel quiser enviar ficheiros, diga sim ou não e a Nadya diz o que chegou.",
+   "Os mosaicos de ações e o abanar do rato ligam-se e desligam-se por voz, e a Nadya diz como terminou a ação com os ficheiros.",
+   "«Abre as definições do telemóvel» leva à página do Windows; «…do telemóvel sem app», às Ferramentas da ilha.",
+   "Ajuda sobre o telemóvel sem app, os mosaicos e o abanar; as frases novas da Nadya chegam sozinhas."
+  ],
+  "zh": [
+   "语音控制手机连接：“Islora，打开手机”“关闭手机”；手机要发送文件时，说“是”或“否”，Nadya 会告诉你收到了什么。",
+   "可以用语音开关操作磁贴和晃动鼠标，Nadya 会说出文件操作的结果。",
+   "“打开手机设置”会打开 Windows 页面，“打开免装应用的手机设置”会打开岛的“工具”。",
+   "新增免装应用手机、操作磁贴和晃动鼠标的帮助；Nadya 的新语句会自动送达。"
+  ]
+ },
+ {
   "v": "1.8.2",
   "ru": [
    "Телефон без приложения: наведите камеру на QR-код в острове — с телефона можно прислать фото, файлы и текст или забрать файлы с полки. Всё внутри вашей сети Wi-Fi, остров сначала спрашивает.",
