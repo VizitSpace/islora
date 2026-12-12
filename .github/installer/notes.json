@@ -1,5 +1,64 @@
 [
  {
+  "v": "1.8.2",
+  "ru": [
+   "Телефон без приложения: наведите камеру на QR-код в острове — с телефона можно прислать фото, файлы и текст или забрать файлы с полки. Всё внутри вашей сети Wi-Fi, остров сначала спрашивает.",
+   "Плитки действий: перетащите файлы на остров — ZIP, в JPG или PNG, легче, в PDF, на телефон или скопировать путь.",
+   "Встряхните мышь, перетаскивая файл, — остров покажет, куда его бросить (включается в настройках).",
+   "Ислора-помощница: справка «как, где, что такое» по ISLORA и Windows, сказки, новые шутки, факты и загадки; таймер, будильник, яркость и другие числа теперь звучат голосом.",
+   "Картинки WebP теперь можно сжимать и переводить в другие форматы.",
+   "Исправлено: рядом с закладками снова помещаются частые программы."
+  ],
+  "uk": [
+   "Телефон без застосунку: наведіть камеру на QR-код в острові — з телефона можна надіслати фото, файли й текст або забрати файли з полиці. Усе у вашій мережі Wi-Fi, острів спершу питає.",
+   "Плитки дій: перетягніть файли на острів — ZIP, у JPG або PNG, легше, у PDF, на телефон або скопіювати шлях.",
+   "Струсніть мишу, перетягуючи файл, — острів покаже, куди його кинути (вмикається в налаштуваннях).",
+   "Ислора-помічниця: довідка «як, де, що таке» про ISLORA і Windows, казки, нові жарти, факти й загадки; таймер, будильник, яскравість та інші числа тепер звучать голосом.",
+   "Картинки WebP тепер можна стискати й перетворювати в інші формати.",
+   "Виправлено: поруч із закладками знову вміщуються часті програми."
+  ],
+  "en": [
+   "Phone with no app: point the camera at the QR code in the island to send photos, files and text, or take files from the shelf. All inside your Wi-Fi, and the island asks first.",
+   "Action tiles: drag files onto the island — ZIP, to JPG or PNG, lighter, to PDF, to the phone, or copy the path.",
+   "Shake the mouse while dragging a file and the island shows where to drop it (turn it on in settings).",
+   "Islora the assistant: help on ISLORA and Windows (how, where, what is), tales, new jokes, facts and riddles; timer, alarm, brightness and other numbers are now spoken.",
+   "WebP pictures can now be made lighter and turned into other formats.",
+   "Fixed: the programs you use most fit next to the bookmarks again."
+  ],
+  "es": [
+   "Teléfono sin app: apunta la cámara al código QR de la isla para enviar fotos, archivos y texto, o llevarte archivos del estante. Todo dentro de tu Wi-Fi y la isla pregunta antes.",
+   "Mosaicos de acciones: arrastra archivos a la isla — ZIP, a JPG o PNG, más ligero, a PDF, al teléfono o copiar la ruta.",
+   "Agita el ratón mientras arrastras un archivo y la isla muestra dónde soltarlo (se activa en los ajustes).",
+   "Islora, la asistente: ayuda sobre ISLORA y Windows (cómo, dónde, qué es), cuentos, nuevos chistes, datos y adivinanzas; temporizador, alarma, brillo y otros números ahora se dicen en voz alta.",
+   "Las imágenes WebP ahora se pueden aligerar y convertir a otros formatos.",
+   "Corregido: los programas más usados vuelven a caber junto a los marcadores."
+  ],
+  "de": [
+   "Handy ohne App: Kamera auf den QR-Code in der Insel richten, Fotos, Dateien und Text senden oder Dateien aus dem Regal holen. Alles im eigenen WLAN, die Insel fragt zuerst.",
+   "Aktionskacheln: Dateien auf die Insel ziehen — ZIP, zu JPG oder PNG, kleiner, zu PDF, aufs Handy oder Pfad kopieren.",
+   "Maus beim Ziehen einer Datei schütteln — die Insel zeigt, wohin damit (in den Einstellungen einschalten).",
+   "Islora, die Assistentin: Hilfe zu ISLORA und Windows (wie, wo, was ist), Märchen, neue Witze, Fakten und Rätsel; Timer, Wecker, Helligkeit und andere Zahlen werden jetzt gesprochen.",
+   "WebP-Bilder lassen sich jetzt verkleinern und umwandeln.",
+   "Behoben: Die meistgenutzten Programme passen wieder neben die Lesezeichen."
+  ],
+  "pt": [
+   "Telemóvel sem app: aponte a câmara ao código QR da ilha para enviar fotos, ficheiros e texto, ou levar ficheiros da prateleira. Tudo dentro da sua Wi-Fi e a ilha pergunta antes.",
+   "Mosaicos de ações: arraste ficheiros para a ilha — ZIP, para JPG ou PNG, mais leve, para PDF, para o telemóvel ou copiar o caminho.",
+   "Abane o rato ao arrastar um ficheiro e a ilha mostra onde o largar (ative nas definições).",
+   "Islora, a assistente: ajuda sobre o ISLORA e o Windows (como, onde, o que é), contos, novas piadas, factos e adivinhas; temporizador, alarme, brilho e outros números agora são ditos em voz alta.",
+   "As imagens WebP agora podem ficar mais leves e ser convertidas noutros formatos.",
+   "Corrigido: os programas mais usados voltam a caber ao lado dos marcadores."
+  ],
+  "zh": [
+   "无需应用连接手机：用手机相机扫描岛上的二维码，即可发送照片、文件和文字，或取走文件架上的文件。全部在你的 Wi-Fi 内进行，岛会先询问。",
+   "操作磁贴：把文件拖到岛上——ZIP、转 JPG 或 PNG、压缩、转 PDF、发到手机或复制路径。",
+   "拖动文件时晃动鼠标，岛会显示放在哪里（在设置中开启）。",
+   "语音助手 Islora：ISLORA 和 Windows 帮助（怎么做、在哪里、是什么）、童话、新的笑话、趣闻和谜语；计时器、闹钟、亮度等数字现在会读出来。",
+   "现在可以压缩 WebP 图片并转换为其他格式。",
+   "修复：最常用的程序又能放在书签旁边了。"
+  ]
+ },
+ {
   "v": "1.8.1",
   "ru": [
    "Новые слова и фразы Нади приходят сами, без обновления программы: раз в день остров проверяет голос и тихо докачивает только то, что изменилось."
