@@ -5,6 +5,8 @@ name: Build installer
 #   downloads/latest.json — по нему ISLORA узнаёт об обновлении и скачивает установщик сама
 # Проверяет: чистую установку и обновление поверх прошлой версии (настройки остаются).
 # К релизу v<версия> прикрепляет только установщик.
+# Если в .github/installer/RELEASE стоит та же версия, что и в VERSION, релиз v<версия> создаётся сам
+# (после команды владельца «выпускай» файлы кладутся сюда, остальное делает эта задача).
 on:
   workflow_dispatch:
   push:
@@ -161,3 +163,42 @@ jobs:
           if ($LASTEXITCODE -ne 0) { "Релиза v$ver ещё нет — файлы лежат в downloads/."; exit 0 }
           # one file in the release: the setup (it puts the right version for the computer)
           gh release upload "v$ver" "out/ISLORA_Setup_$ver.exe" --clobber --repo ${{ github.repository }}
+
+  release:
+    # Новая версия: релиз vX.Y.Z создаётся сам, с описанием и установщиком. Только когда владелец
+    # сказал «выпускай»: тогда в .github/installer/RELEASE записана эта же версия.
+    # Описание: .github/installer/release-body.md, если его первая строка называет эту версию; иначе
+    # собирается из заметок latest.json (русский, українська, English).
+    needs: build
+    if: github.event_name != 'release' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Create the release of the new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          ver=$(jq -r .version downloads/latest.json)
+          want=$(tr -d ' \r\n' < .github/installer/RELEASE 2>/dev/null || true)
+          tag="v$ver"
+          case "$ver" in
+            ""|null|*-*) echo "Версия «$ver» не выпускается (пусто или пробная сборка)."; exit 0 ;;
+          esac
+          if [ "$want" != "$ver" ]; then
+            echo "Команды «выпускай» для $ver не было (в RELEASE стоит «$want»): релиз не создаётся."; exit 0
+          fi
+          exe="downloads/ISLORA_Setup_$ver.exe"
+          test -f "$exe" || { echo "Нет файла $exe"; exit 1; }
+          echo "$(jq -r .sha256 downloads/latest.json)  $exe" | sha256sum -c -
+          bash .github/installer/release-body.sh "$ver" > body.md
+          echo "----- описание -----"; cat body.md; echo "--------------------"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Релиз $tag уже есть."
+            gh release upload "$tag" "$exe" --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$tag" "$exe" --repo "$GITHUB_REPOSITORY" --target main --title "ISLORA $ver" --notes-file body.md --latest
+          fi
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json name,assets -q '.name + ": " + ([.assets[].name] | join(", "))'
