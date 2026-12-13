@@ -1,5 +1,78 @@
 [
  {
+  "v": "1.9.0",
+  "ru": [
+   "Суфлёр: текст выступления плывёт в острове под камерой — сам, пока вы говорите, или слово за словом; его не видно в записи и на демонстрации экрана.",
+   "Перерывы: отдых для глаз 20-20-20, перерыв с отсчётом и вода; напоминание ждёт во время звонка, игры и печати; статистика за неделю.",
+   "ИИ-помощники (отдельная страница настроек): статус Claude Code и Codex, кнопки «Разрешить / Запретить» в острове, остаток лимитов, общий адрес для других помощников.",
+   "Виджеты по ссылке: число или текст с сайта, вашего сервера или из файла — на главной странице острова, с предупреждением о пределе.",
+   "Полка: срок хранения файлов и ручка «Все», которая вытаскивает их разом. Второй плеер кружком. Свечение цветом активной программы и ряд открытых программ.",
+   "Остров можно поставить в угол: он прилипает к центру и углам и открывается внутрь экрана. Компьютеры в другой сети находятся по адресу (VPN, Tailscale).",
+   "Быстрый перевод выделенного текста по клавише, архив сделанных дел в Markdown, всплывашка VPN.",
+   "О новой версии теперь сообщает небольшая карточка в углу экрана; в «О программе» — другие программы VizitSpace."
+  ],
+  "uk": [
+   "Суфлер: текст виступу пливе в острові під камерою — сам, поки ви говорите, або слово за словом; його не видно в записі та на демонстрації екрана.",
+   "Перерви: відпочинок для очей 20-20-20, перерва з відліком і вода; нагадування чекає під час дзвінка, гри та друку; статистика за тиждень.",
+   "ШІ-помічники (окрема сторінка налаштувань): стан Claude Code і Codex, кнопки «Дозволити / Заборонити» в острові, залишок лімітів, спільна адреса для інших помічників.",
+   "Віджети за посиланням: число чи текст із сайту, вашого сервера або з файлу — на головній сторінці острова, з попередженням про межу.",
+   "Полиця: термін зберігання файлів і ручка «Усі», яка витягує їх разом. Другий плеєр кружечком. Світіння кольором активної програми та ряд відкритих програм.",
+   "Острів можна поставити в кут: він прилипає до центру й кутів і відкривається всередину екрана. Комп'ютери в іншій мережі знаходяться за адресою (VPN, Tailscale).",
+   "Швидкий переклад виділеного тексту за клавішею, архів зроблених справ у Markdown, сповіщення про VPN.",
+   "Про нову версію тепер повідомляє невелика картка в куті екрана; в «Про програму» — інші програми VizitSpace."
+  ],
+  "en": [
+   "Teleprompter: the text of your talk moves in the island under the camera — by itself, while you speak, or word by word; it is not seen in recordings or a shared screen.",
+   "Breaks: 20-20-20 rest for the eyes, a break with a countdown, and water; a reminder waits during a call, a game and typing; numbers of the week.",
+   "AI agents (a settings page of their own): the state of Claude Code and Codex, Allow / Deny buttons in the island, the limits left, a common address for other agents.",
+   "Widgets by a link: a number or a text from a site, your own server or a file on the home page of the island, with a warning at a limit.",
+   "Shelf: files leave after a time you choose, and the handle “All” drags them out at once. A second player as a circle. A glow in the colour of the program in front and a row of open programs.",
+   "The island can stand in a corner: it snaps to the centre and the corners and opens inward. Computers in another network are found by their address (VPN, Tailscale).",
+   "Quick translation of the selected text by a hotkey, an archive of done to-dos in Markdown, a note when a VPN comes or goes.",
+   "A new version is now told by a small card in the corner of the screen; About lists the other VizitSpace apps."
+  ],
+  "es": [
+   "Teleprompter: el texto de su charla se mueve en la isla bajo la cámara: solo, mientras habla o palabra por palabra; no sale en grabaciones ni al compartir pantalla.",
+   "Descansos: 20-20-20 para la vista, descanso con cuenta atrás y agua; el aviso espera durante una llamada, un juego y al escribir; cifras de la semana.",
+   "Agentes de IA (página propia en los ajustes): estado de Claude Code y Codex, botones Permitir / Denegar en la isla, límites restantes y una dirección común para otros agentes.",
+   "Widgets por enlace: un número o texto de un sitio, de su servidor o de un archivo en la página principal de la isla, con aviso de límite.",
+   "Estante: los archivos salen tras el tiempo elegido y el asa «Todos» los saca a la vez. Segundo reproductor en un círculo. Brillo del color del programa activo y fila de programas abiertos.",
+   "La isla puede estar en una esquina: se ajusta al centro y a las esquinas y se abre hacia dentro. Los equipos de otra red se encuentran por su dirección (VPN, Tailscale).",
+   "Traducción rápida del texto seleccionado con un atajo, archivo de tareas hechas en Markdown y aviso de VPN.",
+   "Una pequeña tarjeta en la esquina avisa de una versión nueva; en «Acerca de» están las otras apps de VizitSpace."
+  ],
+  "de": [
+   "Teleprompter: der Text Ihres Vortrags läuft in der Insel unter der Kamera – von selbst, solange Sie sprechen, oder Wort für Wort; in Aufnahmen und Bildschirmfreigaben ist er nicht zu sehen.",
+   "Pausen: 20-20-20 für die Augen, Pause mit Countdown und Wasser; die Erinnerung wartet bei Anruf, Spiel und Tippen; Wochenzahlen.",
+   "KI-Agenten (eigene Einstellungsseite): Status von Claude Code und Codex, Knöpfe Erlauben / Ablehnen in der Insel, verbleibende Limits, eine gemeinsame Adresse für andere Agenten.",
+   "Widgets per Link: eine Zahl oder ein Text von einer Website, Ihrem Server oder aus einer Datei auf der Startseite der Insel, mit Warnung am Limit.",
+   "Regal: Dateien verschwinden nach gewählter Zeit, der Griff „Alle“ zieht sie auf einmal heraus. Zweiter Player als Kreis. Leuchten in der Farbe des vorderen Programms und eine Reihe offener Programme.",
+   "Die Insel kann in einer Ecke stehen: sie rastet an Mitte und Ecken ein und öffnet sich nach innen. Computer in einem anderen Netz werden per Adresse gefunden (VPN, Tailscale).",
+   "Schnellübersetzung des markierten Texts per Taste, Archiv erledigter Aufgaben in Markdown, Hinweis bei VPN.",
+   "Eine kleine Karte in der Bildschirmecke meldet neue Versionen; unter „Über“ stehen die anderen Programme von VizitSpace."
+  ],
+  "pt": [
+   "Teleponto: o texto da sua fala move-se na ilha por baixo da câmara — sozinho, enquanto fala ou palavra a palavra; não aparece em gravações nem na partilha de ecrã.",
+   "Pausas: 20-20-20 para os olhos, pausa com contagem e água; o lembrete espera durante uma chamada, um jogo e a escrita; números da semana.",
+   "Agentes de IA (página própria nas definições): estado do Claude Code e do Codex, botões Permitir / Recusar na ilha, limites restantes e um endereço comum para outros agentes.",
+   "Widgets por ligação: um número ou texto de um site, do seu servidor ou de um ficheiro na página inicial da ilha, com aviso de limite.",
+   "Prateleira: os ficheiros saem após o tempo escolhido e a pega «Todos» tira-os de uma vez. Segundo leitor num círculo. Brilho da cor do programa à frente e fila de programas abertos.",
+   "A ilha pode ficar num canto: encaixa no centro e nos cantos e abre para dentro. Computadores noutra rede encontram-se pelo endereço (VPN, Tailscale).",
+   "Tradução rápida do texto selecionado por atalho, arquivo de tarefas feitas em Markdown e aviso de VPN.",
+   "Um pequeno cartão no canto do ecrã avisa de uma versão nova; em «Sobre» estão as outras apps da VizitSpace."
+  ],
+  "zh": [
+   "提词器：讲稿在摄像头下方的灵动岛中滚动——自动、随您说话或逐词跟随；录屏和屏幕共享中看不到。",
+   "休息：20-20-20 护眼、带倒计时的休息和喝水提醒；通话、游戏和打字时提醒会等待；提供每周统计。",
+   "AI 助手（独立设置页）：Claude Code 和 Codex 的状态、灵动岛中的“允许 / 拒绝”按钮、剩余限额，以及供其他助手使用的通用地址。",
+   "链接小组件：把网站、您的服务器或文件中的数字或文本放到灵动岛主页，并可设置限值提醒。",
+   "文件架：文件到期自动移出，“全部”手柄可一次拖出所有文件。第二个播放器以小圆圈显示。以前台程序颜色发光，并显示已打开程序的图标。",
+   "灵动岛可放在角落：自动吸附到中心和角落，并向屏幕内侧展开。其他网络中的电脑可按地址查找（VPN、Tailscale）。",
+   "快捷键快速翻译所选文本、已完成待办的 Markdown 归档、VPN 连接提示。",
+   "新版本由屏幕角落的小卡片提示；“关于”中列出 VizitSpace 的其他软件。"
+  ]
+ },
+ {
   "v": "1.8.3",
   "ru": [
    "Телефон голосом: «Ислора, открой телефон», «закрой телефон»; когда телефон хочет прислать файлы, ответьте «да» или «нет» — Надя сама скажет, что пришло.",
