@@ -1,5 +1,85 @@
 [
  {
+  "v": "1.10.0",
+  "ru": [
+   "«Жидкое стекло»: новый стиль острова — он преломляет и размывает то, что под ним, и сам подбирает оттенок под фон.",
+   "«Ателье»: Alt+щелчок по части острова открывает рядом панель только про неё — шрифт, размер и цвет часов, форма и вращение обложки, ширина, скругление и обводка острова.",
+   "Остров в панели задач: новое место рядом с кнопками Windows. Замок на месте, булавка «не сворачивать», своё место для каждой программы, скрытие перед выбранными программами.",
+   "Жесты по свёрнутому острову: колесо, двойной щелчок и средняя кнопка — громкость, пауза, следующий трек и другое на выбор.",
+   "Времена года и новогоднее настроение, спокойное или живое движение, часы на 12 часов и с секундами, своя строка покоя, «наряды» — вид острова по программе или времени.",
+   "Умные мелочи: тишина, пока вы печатаете; лёгкая графика на малом заряде; совет по погоде в приветствии; вечерняя карточка перед ранней встречей; привычный инструмент на главной.",
+   "Таймер сна для музыки, правила для уведомлений (важные слова, цвет, тишина), тихие ночи, бегущая строка для длинных названий, запасной сервис погоды.",
+   "ИИ-помощники: план задач Claude Code на главной странице и поддержка Antigravity. FPS в играх (нужно один раз разрешить).",
+   "Настройки: поиск по всем страницам и страница «Проверка», которая показывает, что работает, а что нет."
+  ],
+  "uk": [
+   "«Рідке скло»: новий стиль острова — він заломлює й розмиває те, що під ним, і сам добирає відтінок під тло.",
+   "«Ательє»: Alt+клацання по частині острова відкриває поруч панель лише про неї — шрифт, розмір і колір годинника, форма й обертання обкладинки, ширина, заокруглення та обведення острова.",
+   "Острів у панелі завдань: нове місце поруч із кнопками Windows. Замок на місці, шпилька «не згортати», власне місце для кожної програми, приховування перед вибраними програмами.",
+   "Жести по згорнутому острову: коліщатко, подвійне клацання й середня кнопка — гучність, пауза, наступний трек та інше на вибір.",
+   "Пори року й новорічний настрій, спокійний або живий рух, годинник на 12 годин і з секундами, власний рядок спокою, «вбрання» — вигляд острова за програмою або часом.",
+   "Розумні дрібниці: тиша, поки ви друкуєте; легка графіка на малому заряді; порада за погодою у привітанні; вечірня картка перед ранньою зустріччю; звичний інструмент на головній.",
+   "Таймер сну для музики, правила для сповіщень (важливі слова, колір, тиша), тихі ночі, рухомий рядок для довгих назв, запасний сервіс погоди.",
+   "ШІ-помічники: план завдань Claude Code на головній сторінці та підтримка Antigravity. FPS в іграх (потрібно один раз дозволити).",
+   "Налаштування: пошук по всіх сторінках і сторінка «Перевірка», яка показує, що працює, а що ні."
+  ],
+  "en": [
+   "Liquid glass: a new island style that bends and blurs what is under it and picks its tint from the backdrop.",
+   "The Atelier: Alt+click a part of the island to open a small panel just for it — clock font, size and colour, cover shape and spin, island width, roundness and outline.",
+   "The island in the taskbar: a new place next to the Windows buttons. Lock in place, a pin to keep it open, a place of its own for each program, hiding in front of chosen programs.",
+   "Gestures on the folded island: wheel, double click and middle button — volume, pause, next track and more, your choice.",
+   "Seasons and a New Year mood, calm or lively motion, a 12-hour clock and seconds, your own idle line, outfits — the island's look by program or time.",
+   "Smart touches: quiet while you type; lighter graphics on a low battery; weather advice in the greeting; an evening card before an early meeting; your usual tool on the home page.",
+   "Sleep timer for music, notification rules (important words, colour, silence), quiet nights, scrolling for long titles, a backup weather service.",
+   "AI agents: the Claude Code task plan on the home page and Antigravity support. FPS in games (needs a one-time permission).",
+   "Settings: search across all pages and a Check page that shows what works and what does not."
+  ],
+  "es": [
+   "Vidrio líquido: un nuevo estilo de la isla que refracta y difumina lo que hay debajo y elige su tono según el fondo.",
+   "El Atelier: Alt+clic en una parte de la isla abre un pequeño panel solo para ella — fuente, tamaño y color del reloj, forma y giro de la carátula, ancho, redondeo y contorno de la isla.",
+   "La isla en la barra de tareas: un nuevo lugar junto a los botones de Windows. Bloqueo de posición, chincheta para mantenerla abierta, un lugar propio para cada programa, ocultarla ante los programas elegidos.",
+   "Gestos sobre la isla plegada: rueda, doble clic y botón central — volumen, pausa, pista siguiente y más, a tu elección.",
+   "Estaciones y ambiente de Año Nuevo, movimiento tranquilo o vivo, reloj de 12 horas y con segundos, tu propia línea de reposo, atuendos — el aspecto de la isla según el programa o la hora.",
+   "Detalles inteligentes: silencio mientras escribes; gráficos más ligeros con poca batería; consejo del tiempo en el saludo; tarjeta nocturna antes de una reunión temprana; tu herramienta habitual en el inicio.",
+   "Temporizador de sueño para la música, reglas de notificaciones (palabras importantes, color, silencio), noches tranquilas, desplazamiento de títulos largos, servicio de tiempo de reserva.",
+   "Asistentes de IA: el plan de tareas de Claude Code en el inicio y compatibilidad con Antigravity. FPS en juegos (requiere un permiso único).",
+   "Ajustes: búsqueda en todas las páginas y una página «Comprobación» que muestra qué funciona y qué no."
+  ],
+  "de": [
+   "Flüssiges Glas: ein neuer Stil der Insel, der bricht und weichzeichnet, was darunter liegt, und seinen Ton dem Hintergrund anpasst.",
+   "Das Atelier: Alt+Klick auf einen Teil der Insel öffnet daneben ein kleines Fenster nur dafür — Schrift, Größe und Farbe der Uhr, Form und Drehung des Covers, Breite, Rundung und Umriss der Insel.",
+   "Die Insel in der Taskleiste: ein neuer Platz neben den Windows-Schaltflächen. Position sperren, anheften, damit sie offen bleibt, ein eigener Platz für jedes Programm, Ausblenden vor gewählten Programmen.",
+   "Gesten auf der eingeklappten Insel: Mausrad, Doppelklick und mittlere Taste — Lautstärke, Pause, nächster Titel und mehr nach Wahl.",
+   "Jahreszeiten und Neujahrsstimmung, ruhige oder lebhafte Bewegung, 12-Stunden-Uhr und Sekunden, eine eigene Ruhezeile, Outfits — das Aussehen der Insel je nach Programm oder Uhrzeit.",
+   "Kluge Kleinigkeiten: Ruhe, während Sie tippen; leichtere Grafik bei niedrigem Akku; Wettertipp in der Begrüßung; Abendkarte vor einem frühen Termin; Ihr gewohntes Werkzeug auf der Startseite.",
+   "Schlaf-Timer für Musik, Regeln für Benachrichtigungen (wichtige Wörter, Farbe, Stille), ruhige Nächte, Laufschrift für lange Titel, ein Ersatz-Wetterdienst.",
+   "KI-Assistenten: der Aufgabenplan von Claude Code auf der Startseite und Unterstützung für Antigravity. FPS in Spielen (einmalige Erlaubnis nötig).",
+   "Einstellungen: Suche über alle Seiten und eine Seite «Prüfung», die zeigt, was funktioniert und was nicht."
+  ],
+  "pt": [
+   "Vidro líquido: um novo estilo da ilha que refrata e desfoca o que está por baixo e escolhe o tom conforme o fundo.",
+   "O Ateliê: Alt+clique numa parte da ilha abre um pequeno painel só para ela — fonte, tamanho e cor do relógio, forma e rotação da capa, largura, arredondamento e contorno da ilha.",
+   "A ilha na barra de tarefas: um novo lugar ao lado dos botões do Windows. Bloqueio de posição, alfinete para mantê-la aberta, um lugar próprio para cada programa, ocultar diante dos programas escolhidos.",
+   "Gestos na ilha recolhida: roda, duplo clique e botão do meio — volume, pausa, faixa seguinte e mais, à sua escolha.",
+   "Estações e clima de Ano Novo, movimento calmo ou vivo, relógio de 12 horas e com segundos, a sua própria linha de repouso, trajes — o visual da ilha conforme o programa ou a hora.",
+   "Detalhes inteligentes: silêncio enquanto digita; gráficos mais leves com pouca bateria; conselho do tempo na saudação; cartão noturno antes de uma reunião cedo; a sua ferramenta habitual no início.",
+   "Temporizador de sono para a música, regras de notificações (palavras importantes, cor, silêncio), noites tranquilas, rolagem de títulos longos, serviço de tempo de reserva.",
+   "Assistentes de IA: o plano de tarefas do Claude Code no início e suporte ao Antigravity. FPS em jogos (requer permissão única).",
+   "Definições: pesquisa em todas as páginas e uma página «Verificação» que mostra o que funciona e o que não."
+  ],
+  "zh": [
+   "液态玻璃：全新的灵动岛样式，会折射并模糊下方的内容，并根据背景自动选择色调。",
+   "工坊：按住 Alt 点击灵动岛的某个部分，旁边会打开只针对它的小面板——时钟的字体、大小和颜色，封面的形状和旋转，灵动岛的宽度、圆角和描边。",
+   "灵动岛可放进任务栏：位于 Windows 按钮旁的新位置。锁定位置、图钉保持展开、为每个程序设置单独的位置、在选定程序前自动隐藏。",
+   "折叠状态下的手势：滚轮、双击和中键——音量、暂停、下一首等，可自行选择。",
+   "四季与新年氛围、平静或活泼的动效、12 小时制和秒显示、自定义待机文字、“装扮”——按程序或时间切换灵动岛外观。",
+   "智能细节：打字时保持安静；电量低时使用更轻的图形；问候中的天气建议；早会前一晚的提醒卡片；主页上显示常用工具。",
+   "音乐睡眠定时器、通知规则（重要词、颜色、静音）、安静夜间、长标题滚动显示、备用天气服务。",
+   "AI 助手：主页显示 Claude Code 的任务计划，并支持 Antigravity。游戏内 FPS（需一次性授权）。",
+   "设置：全页面搜索，以及显示哪些功能正常、哪些不正常的“检查”页面。"
+  ]
+ },
+ {
   "v": "1.9.0",
   "ru": [
    "Суфлёр: текст выступления плывёт в острове под камерой — сам, пока вы говорите, или слово за словом; его не видно в записи и на демонстрации экрана.",
