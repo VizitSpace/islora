@@ -1,5 +1,43 @@
 [
  {
+  "v": "1.11.1",
+  "ru": [
+   "AIMP: больше не открывается окно «Добавить ссылку» при смене трека и паузе; полоска прогресса и перемотка работают правильно.",
+   "Цветная погода теперь действительно цветная: голубое облако, жёлтое солнце, синий дождь.",
+   "Кнопка «Показать» у нового сообщения открывает мессенджер, даже если он свёрнут в трей."
+  ],
+  "uk": [
+   "AIMP: більше не відкривається вікно «Додати посилання» під час зміни треку й паузи; смужка прогресу та перемотування працюють правильно.",
+   "Кольорова погода тепер справді кольорова: блакитна хмара, жовте сонце, синій дощ.",
+   "Кнопка «Показати» у нового повідомлення відкриває месенджер, навіть якщо його згорнуто в трей."
+  ],
+  "en": [
+   "AIMP: the “Add link” window no longer opens on a track change or pause; the progress bar and seeking work correctly.",
+   "Weather in colour is now really in colour: a blue cloud, a yellow sun, blue rain.",
+   "The “Show” button of a new message opens the messenger even when it sits in the tray."
+  ],
+  "es": [
+   "AIMP: ya no se abre la ventana «Añadir enlace» al cambiar de pista o pausar; la barra de progreso y el avance funcionan bien.",
+   "El tiempo en color ahora es realmente en color: nube azul, sol amarillo, lluvia azul.",
+   "El botón «Mostrar» de un mensaje nuevo abre el mensajero aunque esté en la bandeja."
+  ],
+  "de": [
+   "AIMP: Das Fenster «Link hinzufügen» öffnet sich nicht mehr bei Titelwechsel und Pause; Fortschrittsbalken und Spulen funktionieren richtig.",
+   "Wetter in Farbe ist jetzt wirklich farbig: blaue Wolke, gelbe Sonne, blauer Regen.",
+   "Die Schaltfläche «Anzeigen» einer neuen Nachricht öffnet den Messenger auch aus dem Infobereich."
+  ],
+  "pt": [
+   "AIMP: a janela «Adicionar ligação» já não abre ao mudar de faixa ou pausar; a barra de progresso e o avanço funcionam bem.",
+   "O tempo a cores agora é mesmo a cores: nuvem azul, sol amarelo, chuva azul.",
+   "O botão «Mostrar» de uma nova mensagem abre o mensageiro mesmo quando está na bandeja."
+  ],
+  "zh": [
+   "AIMP：切换歌曲或暂停时不再弹出“添加链接”窗口；进度条和跳转工作正常。",
+   "彩色天气现在真正有颜色：蓝色云朵、黄色太阳、蓝色雨滴。",
+   "新消息的“显示”按钮即使在聊天软件最小化到托盘时也能打开它。"
+  ]
+ },
+ {
   "v": "1.11.0",
   "ru": [
    "Плитки рядом с островом: погода, закат, процессор, батарея и другое слева и справа от свёрнутого острова. Включается во «Внешнем виде».",
