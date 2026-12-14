@@ -1,5 +1,92 @@
 [
  {
+  "v": "1.11.0",
+  "ru": [
+   "Плитки рядом с островом: погода, закат, процессор, батарея и другое слева и справа от свёрнутого острова. Включается во «Внешнем виде».",
+   "AIMP и Winamp: остров читает их напрямую — название, обложка, пауза, перемотка.",
+   "Снимок экрана: прочитать текст (читает сама Windows), перевести, прочитать QR-код, порисовать ручкой, маркером и стрелками.",
+   "Напоминания словами: «позвонить маме завтра 9:00», «чай через 20 мин» в заметке — остров напомнит в это время.",
+   "Избранные треки с сердечком, караоке — свет бежит по строке песни, в погоде давление, УФ-индекс и солнце на дуге.",
+   "Сообщения по заголовку окна (для портативного Telegram и других), долгие задачи 7-Zip, WinRAR и других программ в острове.",
+   "Остров не мешает: быстрый курсор проходит сквозь него, уведомление встаёт рядом с раскрытым островом, в покое остров может бледнеть.",
+   "Внешний вид: ползунки жидкого стекла, тема одной строкой текста, дата под часами, цветная погода, иней, цвет приложения у сообщения.",
+   "Удобство: подсказки у кнопок, значки в два ряда, правый щелчок убирает значок, Ctrl+перетаскивание меняет порядок и ширину, «Чистый стол».",
+   "Настройки больше не теряются, если файл занят или повреждён. Исправлено: «Копирование» и зависание при очистке корзины."
+  ],
+  "uk": [
+   "Плитки поруч з островом: погода, захід сонця, процесор, батарея та інше ліворуч і праворуч від згорнутого острова. Вмикається у «Зовнішньому вигляді».",
+   "AIMP і Winamp: острів читає їх напряму — назва, обкладинка, пауза, перемотування.",
+   "Знімок екрана: прочитати текст (читає сама Windows), перекласти, прочитати QR-код, помалювати ручкою, маркером і стрілками.",
+   "Нагадування словами: «подзвонити мамі завтра 9:00», «чай через 20 хв» у нотатці — острів нагадає в цей час.",
+   "Улюблені треки із сердечком, караоке — світло біжить рядком пісні, у погоді тиск, УФ-індекс і сонце на дузі.",
+   "Повідомлення за заголовком вікна (для портативного Telegram та інших), довгі завдання 7-Zip, WinRAR та інших програм в острові.",
+   "Острів не заважає: швидкий курсор проходить крізь нього, сповіщення стає поруч із розкритим островом, у спокої острів може блякнути.",
+   "Зовнішній вигляд: повзунки рідкого скла, тема одним рядком тексту, дата під годинником, кольорова погода, іній, колір застосунку в повідомлення.",
+   "Зручність: підказки біля кнопок, значки у два ряди, праве клацання прибирає значок, Ctrl+перетягування змінює порядок і ширину, «Чистий стіл».",
+   "Налаштування більше не губляться, якщо файл зайнятий або пошкоджений. Виправлено: «Копіювання» і зависання під час очищення кошика."
+  ],
+  "en": [
+   "Tiles beside the island: weather, sunset, processor, battery and more to the left and right of the folded island. Turned on in Appearance.",
+   "AIMP and Winamp: the island reads them directly — title, cover, pause, seek.",
+   "Screenshots: read the text (Windows itself reads it), translate it, read a QR code, draw with a pen, a marker and arrows.",
+   "Reminders in plain words: “call mum tomorrow 9:00”, “tea in 20 min” in a note — the island reminds you at that time.",
+   "Liked tracks with a heart, karaoke — the light runs across the line of the song; pressure, UV index and the sun's arc in the weather.",
+   "Messages by the window title (for a portable Telegram and others), long jobs of 7-Zip, WinRAR and other programs in the island.",
+   "Out of the way: a fast pointer passes through the island, a notice stands beside the open island, the idle island can fade.",
+   "Appearance: sliders for liquid glass, a theme as one line of text, the date under the clock, weather in colour, frost, a message in its app's colour.",
+   "Comfort: hints for buttons, icons in two rows, a right click takes an icon off, Ctrl+drag changes the order and the width, Clean desktop.",
+   "Settings are no longer lost when the file is busy or damaged. Fixed: “Copying” and the hang when the Recycle Bin is emptied."
+  ],
+  "es": [
+   "Fichas junto a la isla: tiempo, puesta de sol, procesador, batería y más a la izquierda y derecha de la isla plegada. Se activa en Apariencia.",
+   "AIMP y Winamp: la isla los lee directamente — título, carátula, pausa, avance.",
+   "Capturas: leer el texto (lo lee el propio Windows), traducirlo, leer un código QR, dibujar con bolígrafo, marcador y flechas.",
+   "Recordatorios con palabras: «llamar a mamá mañana 9:00», «té en 20 min» en una nota — la isla lo recuerda a esa hora.",
+   "Pistas favoritas con un corazón, karaoke — la luz recorre la línea de la canción; presión, índice UV y arco del sol en el tiempo.",
+   "Mensajes por el título de la ventana (para Telegram portátil y otros), tareas largas de 7-Zip, WinRAR y otros programas en la isla.",
+   "Sin estorbar: el puntero rápido atraviesa la isla, el aviso se coloca junto a la isla abierta, la isla en reposo puede atenuarse.",
+   "Apariencia: controles del vidrio líquido, tema en una línea de texto, fecha bajo el reloj, tiempo en color, escarcha, mensaje con el color de su app.",
+   "Comodidad: sugerencias de los botones, iconos en dos filas, clic derecho quita un icono, Ctrl+arrastrar cambia el orden y el ancho, Escritorio limpio.",
+   "Los ajustes ya no se pierden si el archivo está ocupado o dañado. Corregido: «Copiando» y el bloqueo al vaciar la papelera."
+  ],
+  "de": [
+   "Kacheln neben der Insel: Wetter, Sonnenuntergang, Prozessor, Akku und mehr links und rechts der eingeklappten Insel. Einschalten unter Aussehen.",
+   "AIMP und Winamp: Die Insel liest sie direkt — Titel, Cover, Pause, Spulen.",
+   "Screenshots: Text lesen (Windows liest ihn selbst), übersetzen, QR-Code lesen, mit Stift, Marker und Pfeilen zeichnen.",
+   "Erinnerungen in Worten: «Mama anrufen morgen 9:00», «Tee in 20 min» in einer Notiz — die Insel erinnert zur rechten Zeit.",
+   "Lieblingstitel mit Herz, Karaoke — das Licht läuft über die Liedzeile; Luftdruck, UV-Index und Sonnenbogen im Wetter.",
+   "Nachrichten über den Fenstertitel (für portables Telegram und andere), lange Aufgaben von 7-Zip, WinRAR und anderen Programmen in der Insel.",
+   "Nicht im Weg: Ein schneller Zeiger geht durch die Insel, ein Hinweis steht neben der offenen Insel, im Ruhezustand kann sie verblassen.",
+   "Aussehen: Regler für flüssiges Glas, Design als eine Textzeile, Datum unter der Uhr, Wetter in Farbe, Raureif, Nachricht in der Farbe ihrer App.",
+   "Komfort: Hinweise zu Schaltflächen, Symbole in zwei Reihen, Rechtsklick entfernt ein Symbol, Strg+Ziehen ändert Reihenfolge und Breite, Aufgeräumter Desktop.",
+   "Einstellungen gehen nicht mehr verloren, wenn die Datei belegt oder beschädigt ist. Behoben: «Kopieren» und das Hängen beim Leeren des Papierkorbs."
+  ],
+  "pt": [
+   "Blocos ao lado da ilha: tempo, pôr do sol, processador, bateria e mais à esquerda e à direita da ilha recolhida. Ativa-se em Aparência.",
+   "AIMP e Winamp: a ilha lê-os diretamente — título, capa, pausa, avanço.",
+   "Capturas: ler o texto (o próprio Windows lê), traduzir, ler um código QR, desenhar com caneta, marcador e setas.",
+   "Lembretes por palavras: «ligar à mãe amanhã 9:00», «chá em 20 min» numa nota — a ilha lembra a essa hora.",
+   "Faixas favoritas com um coração, karaoke — a luz percorre a linha da música; pressão, índice UV e arco do sol no tempo.",
+   "Mensagens pelo título da janela (para Telegram portátil e outros), tarefas longas do 7-Zip, WinRAR e outros programas na ilha.",
+   "Sem estorvar: o ponteiro rápido atravessa a ilha, o aviso fica ao lado da ilha aberta, em repouso a ilha pode esbater.",
+   "Aparência: controlos do vidro líquido, tema numa linha de texto, data sob o relógio, tempo a cores, geada, mensagem na cor da sua app.",
+   "Conforto: dicas dos botões, ícones em duas filas, clique direito tira um ícone, Ctrl+arrastar muda a ordem e a largura, Ambiente limpo.",
+   "As definições já não se perdem se o ficheiro estiver ocupado ou danificado. Corrigido: «Copiando» e o bloqueio ao esvaziar a reciclagem."
+  ],
+  "zh": [
+   "灵动岛两侧的小卡片：天气、日落、处理器、电池等显示在折叠灵动岛的左右。在“外观”中开启。",
+   "AIMP 和 Winamp：灵动岛直接读取它们——标题、封面、暂停、跳转。",
+   "截图：识别文字（由 Windows 自身识别）、翻译、读取二维码，用画笔、荧光笔和箭头标注。",
+   "用文字设置提醒：在笔记中写“明天 9:00 给妈妈打电话”“20分钟后喝茶”，灵动岛会按时提醒。",
+   "带心形的喜欢歌曲、卡拉OK 逐字点亮歌词；天气中新增气压、紫外线指数和太阳轨迹。",
+   "通过窗口标题提示新消息（适用于便携版 Telegram 等），在灵动岛显示 7-Zip、WinRAR 等程序的长任务进度。",
+   "不打扰：快速掠过的指针会穿过灵动岛，通知显示在展开的灵动岛旁，空闲时灵动岛可以变淡。",
+   "外观：液态玻璃滑块、一行文字的主题代码、时钟下方的日期、彩色天气、结霜、消息使用应用的颜色。",
+   "便利：按钮提示、图标分两行、右键移除图标、Ctrl+拖动调整顺序和宽度、“干净桌面”。",
+   "设置文件被占用或损坏时不再丢失设置。已修复：清空回收站时显示“复制”并卡住的问题。"
+  ]
+ },
+ {
   "v": "1.10.0",
   "ru": [
    "«Жидкое стекло»: новый стиль острова — он преломляет и размывает то, что под ним, и сам подбирает оттенок под фон.",
