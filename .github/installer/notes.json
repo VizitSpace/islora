@@ -1,5 +1,71 @@
 [
  {
+  "v": "1.13.0",
+  "ru": [
+   "Звонки: время звонка теперь определяется по звуковой системе — больше не бывает «звонок 1305 часов», даже если Discord открыт сутками.",
+   "«Сброс звонка и кто говорит» (выкл. по умолчанию): красная кнопка «Сбросить» завершает звонок в программе, даже если её окно свёрнуто; полоски показывают, говорят ли собеседники и слышно ли вас.",
+   "«Дождь заранее» (выкл.): остров предупредит, что через полчаса начнётся или скоро закончится дождь или снег.",
+   "«Фото отправителя» (выкл.): в уведомлениях видна аватарка того, кто написал, если Windows её сохранила.",
+   "«Остров на снимках» (выкл.): при защите от записи экрана остров на 10 секунд становится видимым после PrtSc или Win+Shift+S.",
+   "«Двойной клик открывает» (выкл.): двойной клик по острову открывает плеер, погоду, звонок или то, что сейчас показано.",
+   "Исправлено: окно настроек больше не зависает белым после обновления — программа сама чинит своё хранилище; понятное описание в окне Windows «Не отвечает» вместо непонятных знаков; повторный запуск ярлыка больше не создаёт вторую копию в трее."
+  ],
+  "uk": [
+   "Дзвінки: час дзвінка тепер визначається за звуковою системою — більше не буває «дзвінок 1305 годин», навіть якщо Discord відкритий цілодобово.",
+   "«Скидання дзвінка і хто говорить» (вимк. за замовчуванням): червона кнопка «Скинути» завершує дзвінок у програмі, навіть якщо її вікно згорнуте; смужки показують, чи говорять співрозмовники і чи вас чути.",
+   "«Дощ заздалегідь» (вимк.): острів попередить, що за пів години почнеться або скоро закінчиться дощ чи сніг.",
+   "«Фото відправника» (вимк.): у сповіщеннях видно аватарку того, хто написав, якщо Windows її зберегла.",
+   "«Острів на знімках» (вимк.): за захисту від запису екрана острів на 10 секунд стає видимим після PrtSc або Win+Shift+S.",
+   "«Подвійний клік відкриває» (вимк.): подвійний клік по острову відкриває плеєр, погоду, дзвінок або те, що зараз показано.",
+   "Виправлено: вікно налаштувань більше не зависає білим після оновлення — програма сама лагодить своє сховище; зрозумілий опис у вікні Windows «Не відповідає» замість незрозумілих знаків; повторний запуск ярлика більше не створює другу копію в треї."
+  ],
+  "en": [
+   "Calls: call time now comes from the sound system — no more “call lasting 1305 hours”, even when Discord stays open for days.",
+   "“Hang up and who's talking” (off by default): a red “Hang up” button ends the call in the app even when its window is minimised; bars show whether others are talking and whether you can be heard.",
+   "“Rain ahead” (off): the island warns that rain or snow will start in about half an hour or will stop soon.",
+   "“Sender photo” (off): notifications show the sender's picture when Windows has saved it.",
+   "“Island in screenshots” (off): with screen capture protection on, the island becomes visible for 10 seconds after PrtSc or Win+Shift+S.",
+   "“Double-click opens” (off): double-click the island to open the player, weather, call or whatever it shows.",
+   "Fixed: the settings window no longer hangs white after an update — the app repairs its own storage; a clear name in Windows' “Not responding” dialog instead of garbled characters; starting the shortcut again no longer adds a second copy to the tray."
+  ],
+  "es": [
+   "Llamadas: la duración ahora se toma del sistema de sonido — se acabó la «llamada de 1305 horas», aunque Discord esté abierto días.",
+   "«Colgar y quién habla» (desactivado por defecto): un botón rojo «Colgar» termina la llamada en la app aunque su ventana esté minimizada; las barras muestran si hablan los demás y si se te oye.",
+   "«Lluvia por delante» (desactivado): la isla avisa de que la lluvia o la nieve empezará en una media hora o terminará pronto.",
+   "«Foto del remitente» (desactivado): las notificaciones muestran la imagen de quien escribe, si Windows la guardó.",
+   "«Isla en capturas» (desactivado): con la protección de captura activa, la isla se ve durante 10 segundos tras PrtSc o Win+Shift+S.",
+   "«Doble clic abre» (desactivado): doble clic en la isla abre el reproductor, el tiempo, la llamada o lo que muestre.",
+   "Corregido: la ventana de ajustes ya no se queda en blanco tras actualizar — la app repara su propio almacenamiento; nombre claro en el aviso «No responde» de Windows en vez de signos raros; abrir el acceso directo otra vez ya no añade una segunda copia a la bandeja."
+  ],
+  "de": [
+   "Anrufe: Die Anrufdauer kommt jetzt vom Soundsystem — kein „Anruf seit 1305 Stunden“ mehr, auch wenn Discord tagelang offen ist.",
+   "„Auflegen und wer spricht“ (standardmäßig aus): Ein roter „Auflegen“-Knopf beendet den Anruf in der App, auch wenn ihr Fenster minimiert ist; Balken zeigen, ob andere sprechen und ob man dich hört.",
+   "„Regen voraus“ (aus): Die Insel warnt, dass Regen oder Schnee in etwa einer halben Stunde beginnt oder bald aufhört.",
+   "„Absenderfoto“ (aus): Benachrichtigungen zeigen das Bild des Absenders, wenn Windows es gespeichert hat.",
+   "„Insel auf Screenshots“ (aus): Mit Aufnahmeschutz wird die Insel nach PrtSc oder Win+Shift+S für 10 Sekunden sichtbar.",
+   "„Doppelklick öffnet“ (aus): Ein Doppelklick auf die Insel öffnet Player, Wetter, Anruf oder das, was sie gerade zeigt.",
+   "Behoben: Das Einstellungsfenster bleibt nach einem Update nicht mehr weiß hängen — die App repariert ihren Speicher selbst; klarer Name im Windows-Dialog „Reagiert nicht“ statt wirrer Zeichen; erneutes Starten der Verknüpfung legt keine zweite Kopie mehr in den Infobereich."
+  ],
+  "pt": [
+   "Chamadas: a duração agora vem do sistema de som — acabou a «chamada de 1305 horas», mesmo com o Discord aberto por dias.",
+   "«Desligar e quem fala» (desligado por padrão): um botão vermelho «Desligar» encerra a chamada no app mesmo com a janela minimizada; barras mostram se os outros falam e se você é ouvido.",
+   "«Chuva à frente» (desligado): a ilha avisa que a chuva ou a neve começará em cerca de meia hora ou vai parar em breve.",
+   "«Foto do remetente» (desligado): as notificações mostram a imagem de quem escreveu, se o Windows a guardou.",
+   "«Ilha nas capturas» (desligado): com a proteção de captura ativa, a ilha fica visível por 10 segundos após PrtSc ou Win+Shift+S.",
+   "«Clique duplo abre» (desligado): um clique duplo na ilha abre o player, o tempo, a chamada ou o que ela mostra.",
+   "Corrigido: a janela de configurações não trava mais em branco após atualizar — o app repara o próprio armazenamento; nome claro no aviso «Não está respondendo» do Windows em vez de sinais estranhos; abrir o atalho de novo não cria mais uma segunda cópia na bandeja."
+  ],
+  "zh": [
+   "通话：通话时长现在来自声音系统——即使 Discord 连续开着好几天，也不会再出现“通话 1305 小时”。",
+   "“挂断与谁在说话”（默认关闭）：红色“挂断”按钮可结束应用中的通话，即使其窗口已最小化；声音条显示对方是否在说话、你是否能被听到。",
+   "“提前知雨”（关闭）：灵动岛会提醒大约半小时后开始下雨或下雪，或即将停止。",
+   "“发送者照片”（关闭）：如果 Windows 已保存，通知中会显示发送者的头像。",
+   "“截图中显示灵动岛”（关闭）：开启防录屏时，按 PrtSc 或 Win+Shift+S 后灵动岛会显示 10 秒。",
+   "“双击打开”（关闭）：双击灵动岛可打开播放器、天气、通话或当前显示的内容。",
+   "已修复：更新后设置窗口不再白屏卡住——程序会自行修复其存储；Windows“未响应”窗口中显示清晰名称而非乱码；再次启动快捷方式不再在托盘中多出一个副本。"
+  ]
+ },
+ {
   "v": "1.12.0",
   "ru": [
    "Погода карточками: неделя карточками в ряд и сутки по часам с линией температуры, облачностью, осадками и ветром; часы листаются колёсиком. Включается в настройках погоды: «Вид погоды» → «Карточки».",
