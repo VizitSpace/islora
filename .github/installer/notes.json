@@ -1,5 +1,57 @@
 [
  {
+  "v": "1.12.0",
+  "ru": [
+   "Погода карточками: неделя карточками в ряд и сутки по часам с линией температуры, облачностью, осадками и ветром; часы листаются колёсиком. Включается в настройках погоды: «Вид погоды» → «Карточки».",
+   "Плитки рядом с островом: свой размер и карточка при наведении — процессор и память с графиком, погода по часам, батарея, солнце.",
+   "Очистка оперативной памяти: правый клик по плитке памяти или по памяти на панели «Загрузка», с полоской и итогом.",
+   "Часы свёрнутого и открытого острова теперь настраиваются по размеру отдельно.",
+   "Telegram: сообщение из темы показывает «Группа › Тема»; кнопка «Показать» может открыть окно программы или само сообщение."
+  ],
+  "uk": [
+   "Погода картками: тиждень картками в ряд і доба по годинах з лінією температури, хмарністю, опадами та вітром; години гортаються коліщатком. Вмикається в налаштуваннях погоди: «Вигляд погоди» → «Картки».",
+   "Плитки поруч з островом: власний розмір і картка при наведенні — процесор і пам’ять із графіком, погода по годинах, батарея, сонце.",
+   "Очищення оперативної пам’яті: правий клік по плитці пам’яті або по пам’яті на панелі «Навантаження», зі смужкою та підсумком.",
+   "Годинник згорнутого і відкритого острова тепер налаштовується за розміром окремо.",
+   "Telegram: повідомлення з теми показує «Група › Тема»; кнопка «Показати» може відкрити вікно програми або саме повідомлення."
+  ],
+  "en": [
+   "Weather as cards: the week as a row of cards and the next day hour by hour with a temperature line, clouds, rain and wind; scroll the hours with the wheel. Turn it on in the weather settings: “Weather view” → “Cards”.",
+   "Tiles beside the island: their own size and a card on hover — the processor and memory with a graph, the weather by the hour, the battery, the sun.",
+   "Clean the memory: right-click the memory tile or the memory in the “Load” panel, with a progress bar and the result.",
+   "The clock of the folded and of the open island now each have their own size.",
+   "Telegram: a message from a topic shows “Group › Topic”; “Show” can open the program's window or the message itself."
+  ],
+  "es": [
+   "El tiempo en tarjetas: la semana en una fila de tarjetas y el día por horas con una línea de temperatura, nubes, lluvia y viento; las horas se desplazan con la rueda. Actívelo en los ajustes del tiempo: «Vista del tiempo» → «Tarjetas».",
+   "Fichas junto a la isla: tamaño propio y una tarjeta al pasar el puntero: procesador y memoria con gráfico, el tiempo por horas, la batería, el sol.",
+   "Liberar la memoria: clic derecho en la ficha de memoria o en la memoria del panel «Carga», con barra de progreso y resultado.",
+   "El reloj de la isla plegada y el de la abierta tienen ahora cada uno su tamaño.",
+   "Telegram: un mensaje de un tema muestra «Grupo › Tema»; «Mostrar» puede abrir la ventana del programa o el propio mensaje."
+  ],
+  "de": [
+   "Wetter als Karten: die Woche als Kartenreihe und der Tag stündlich mit Temperaturlinie, Wolken, Regen und Wind; die Stunden blättern Sie mit dem Mausrad. Einschalten in den Wettereinstellungen: „Wetteransicht“ → „Karten“.",
+   "Kacheln neben der Insel: eigene Größe und eine Karte beim Daraufzeigen — Prozessor und Speicher mit Diagramm, Wetter nach Stunden, Akku, Sonne.",
+   "Arbeitsspeicher freigeben: Rechtsklick auf die Speicherkachel oder auf den Speicher im Bereich „Auslastung“, mit Fortschrittsbalken und Ergebnis.",
+   "Die Uhr der eingeklappten und der geöffneten Insel haben jetzt jede ihre eigene Größe.",
+   "Telegram: Eine Nachricht aus einem Thema zeigt „Gruppe › Thema“; „Zeigen“ kann das Programmfenster oder die Nachricht selbst öffnen."
+  ],
+  "pt": [
+   "O tempo em cartões: a semana numa fila de cartões e o dia hora a hora com uma linha de temperatura, nuvens, chuva e vento; as horas deslizam com a roda. Ative nas definições do tempo: «Vista do tempo» → «Cartões».",
+   "Blocos ao lado da ilha: tamanho próprio e um cartão ao passar o ponteiro — processador e memória com gráfico, o tempo por horas, a bateria, o sol.",
+   "Limpar a memória: clique direito no bloco da memória ou na memória do painel «Carga», com barra de progresso e resultado.",
+   "O relógio da ilha recolhida e o da aberta têm agora cada um o seu tamanho.",
+   "Telegram: uma mensagem de um tópico mostra «Grupo › Tópico»; «Mostrar» pode abrir a janela do programa ou a própria mensagem."
+  ],
+  "zh": [
+   "卡片式天气：一周以卡片排成一行，未来一天按小时显示温度曲线、云量、降水和风速；用滚轮滚动小时。在天气设置中开启：“天气样式”→“卡片”。",
+   "灵动岛两侧的小卡片：可调大小，指针停留时展开详情——带图表的处理器和内存、逐小时天气、电池、太阳。",
+   "清理内存：右键点击内存卡片或“负载”面板中的内存，带进度条和结果。",
+   "收起和展开时的时钟现在可以分别调整大小。",
+   "Telegram：话题中的消息显示为“群组 › 话题”；“显示”按钮可以打开程序窗口或消息本身。"
+  ]
+ },
+ {
   "v": "1.11.1",
   "ru": [
    "AIMP: больше не открывается окно «Добавить ссылку» при смене трека и паузе; полоска прогресса и перемотка работают правильно.",
